@@ -840,7 +840,7 @@ const HOME_THEMES=[
    '--home-scrim-mid':'rgba(24,14,8,.3)',
    '--home-scrim-right':'rgba(20,12,7,.42)'
   }
- }
+ },
 ];
 const HOME_THEME_QUEUE_KEY='cineCharadesThemeQueueV2';
 function shuffledThemeIndices(excludeIdx){
