@@ -537,7 +537,7 @@ const HOME_THEMES=[
   genres:['Action','Crime'],
   director:'Tinnu Anand',
   quote:'“Rishte mein toh hum tumhare baap lagte hain, naam hai Shahenshah.”',
-  scene:'./themes/shahenshah.jpg',
+  scene:'./themes/shahenshah.jpg?v=20261231-bg4',
   vars:{
    '--home-panel':'rgba(18,24,31,.86)',
    '--home-panel-hover':'rgba(27,35,45,.94)',
@@ -554,7 +554,7 @@ const HOME_THEMES=[
    '--home-badge-bg':'rgba(18,24,31,.88)',
    '--home-badge-ink':'#ffca7a',
    '--home-live-dot':'#f59e2d',
-   '--home-title-font':"'Plus Jakarta Sans','Oswald',sans-serif",
+   '--home-title-font':"'Teko','Oswald',sans-serif",
    '--home-title-track':'-0.5px',
    '--home-title-solid':'#f0f3f7',
    '--home-title-grad':'linear-gradient(180deg,#f7f9fb 0%,#b8c2ce 54%,#9e7648 100%)',
@@ -582,7 +582,7 @@ const HOME_THEMES=[
   genres:['Drama','Romance'],
   director:'K. Asif',
   quote:'“Pyaar kiya toh darna kya?”',
-  scene:'./themes/mughal-e-azam.jpg',
+  scene:'./themes/mughal-e-azam.jpg?v=20261231-bg4',
   vars:{
    '--home-panel':'rgba(44,10,18,.86)',
    '--home-panel-hover':'rgba(60,15,25,.94)',
@@ -599,7 +599,7 @@ const HOME_THEMES=[
    '--home-badge-bg':'rgba(40,9,16,.88)',
    '--home-badge-ink':'#f5da95',
    '--home-live-dot':'#65e69a',
-   '--home-title-font':"'Berkshire Swash','Playfair Display',serif",
+   '--home-title-font':"'Cinzel Decorative','Playfair Display',serif",
    '--home-title-track':'-0.6px',
    '--home-title-solid':'#f6dfa2',
    '--home-title-grad':'linear-gradient(180deg,#fff3cc 0%,#e5be6a 56%,#ad7f2c 100%)',
@@ -627,7 +627,7 @@ const HOME_THEMES=[
   genres:['Comedy','Drama'],
   director:'Manmohan Desai',
   quote:'“My name is Anthony Gonsalves!”',
-  scene:'./themes/amar-akbar-anthony.jpg',
+  scene:'./themes/amar-akbar-anthony.jpg?v=20261231-bg4',
   vars:{
    '--home-panel':'rgba(32,16,28,.86)',
    '--home-panel-hover':'rgba(46,23,39,.94)',
@@ -644,7 +644,7 @@ const HOME_THEMES=[
    '--home-badge-bg':'rgba(30,14,25,.88)',
    '--home-badge-ink':'#ffd875',
    '--home-live-dot':'#65e69a',
-   '--home-title-font':"'Playfair Display','Cormorant Garamond',serif",
+   '--home-title-font':"'Limelight','Berkshire Swash',serif",
    '--home-title-track':'-0.8px',
    '--home-title-solid':'#ffd15c',
    '--home-title-grad':'linear-gradient(180deg,#ffeba8 0%,#f5b838 58%,#c97d16 100%)',
@@ -672,7 +672,7 @@ const HOME_THEMES=[
   genres:['Crime','Drama'],
   director:'Yash Chopra',
   quote:'“Mere paas maa hai.”',
-  scene:'./themes/deewar.jpg',
+  scene:'./themes/deewar.jpg?v=20261231-bg4',
   vars:{
    '--home-panel':'rgba(21,27,32,.86)',
    '--home-panel-hover':'rgba(30,38,44,.94)',
@@ -717,7 +717,7 @@ const HOME_THEMES=[
   genres:['Romance','Drama'],
   director:'Yash Chopra',
   quote:'“Jahan dekhoon... bas Zaara hi Zaara hai.”',
-  scene:'./themes/veer-zaara.jpg',
+  scene:'./themes/veer-zaara.jpg?v=20261231-bg4',
   vars:{
    '--home-panel':'rgba(36,26,16,.86)',
    '--home-panel-hover':'rgba(50,36,22,.94)',
@@ -734,7 +734,7 @@ const HOME_THEMES=[
    '--home-badge-bg':'rgba(34,24,14,.88)',
    '--home-badge-ink':'#f5ddb0',
    '--home-live-dot':'#65e69a',
-   '--home-title-font':"'Cormorant Garamond','Playfair Display',serif",
+   '--home-title-font':"'Alex Brush','Great Vibes',cursive",
    '--home-title-track':'-1.2px',
    '--home-title-solid':'#f6ebd4',
    '--home-title-grad':'linear-gradient(180deg,#fff6df 0%,#ecd08c 58%,#bd9446 100%)',
@@ -807,7 +807,7 @@ const HOME_THEMES=[
   genres:['Action','Drama'],
   director:'Ramesh Sippy',
   quote:'“Kitne aadmi the? ... Jo darr gaya, samjho mar gaya.”',
-  scene:'./themes/sholay.jpg',
+  scene:'./themes/sholay.jpg?v=20270101-bg7',
   vars:{
    '--home-panel':'rgba(36,24,15,.88)',
    '--home-panel-hover':'rgba(50,33,20,.94)',
@@ -824,7 +824,7 @@ const HOME_THEMES=[
    '--home-badge-bg':'rgba(34,22,13,.88)',
    '--home-badge-ink':'#ffd27d',
    '--home-live-dot':'#f59e2d',
-   '--home-title-font':"'Alfa Slab One','Rye',serif",
+   '--home-title-font':"'Rye','Alfa Slab One',serif",
    '--home-title-track':'-0.6px',
    '--home-title-solid':'#f58832',
    '--home-title-grad':'linear-gradient(180deg,#ffbf5a 0%,#ea6a22 56%,#b53a12 100%)',
@@ -841,8 +841,818 @@ const HOME_THEMES=[
    '--home-scrim-right':'rgba(20,12,7,.42)'
   }
  },
+ {
+  id:'baadshah',
+  style:'baadshah',
+  title:'Baadshah',
+  year:1999,
+  decade:'1990s–2000s',
+  language:'Hindi',
+  difficulty:'Lite',
+  genres:['Action','Comedy'],
+  director:'Abbas-Mustan',
+  quote:'“Baadshah ke paas har sawaal ka jawaab hota hai.”',
+  scene:'./themes/baadshah.jpg?v=20261229-bg2',
+  vars:{
+   '--home-panel':'rgba(17,24,39,.86)',
+   '--home-panel-hover':'rgba(25,35,56,.94)',
+   '--home-poster-bg':'linear-gradient(155deg,rgba(22,30,48,.92),rgba(11,15,25,.96))',
+   '--home-border':'rgba(235,193,94,.52)',
+   '--home-border-inner':'rgba(245,212,120,.22)',
+   '--home-accent':'#f2be42',
+   '--home-accent-bright':'#ffe082',
+   '--home-accent-glow':'rgba(242,190,66,.34)',
+   '--home-cta-bg':'linear-gradient(135deg,#ffd966 0%,#e2a82b 100%)',
+   '--home-cta-border':'#ffe899',
+   '--home-cta-ink':'#18140d',
+   '--home-cta-sub':'rgba(24,20,13,.8)',
+   '--home-badge-bg':'rgba(17,24,39,.88)',
+   '--home-badge-ink':'#e8d5a8',
+   '--home-live-dot':'#4ade80',
+   '--home-title-font':"'Audiowide','Orbitron',sans-serif",
+   '--home-title-track':'-0.8px',
+   '--home-title-solid':'#ffe28a',
+   '--home-title-grad':'linear-gradient(180deg,#fff6b8 0%,#f5c249 52%,#9e6a12 100%)',
+   '--home-copy-color':'#e2e8f0',
+   '--home-quote-color':'#f8ecd2',
+   '--home-ring-color':'rgba(242,190,66,.46)',
+   '--home-ring-outer':'rgba(185,28,28,.12)',
+   '--home-ring-glow':'rgba(242,190,66,.22)',
+   '--home-tag-bg':'rgba(30,41,59,.88)',
+   '--home-tag-border':'rgba(235,193,94,.42)',
+   '--home-tag-ink':'#f1f5f9',
+   '--home-scrim-left':'rgba(9,13,22,.46)',
+   '--home-scrim-mid':'rgba(11,16,28,.14)',
+   '--home-scrim-right':'rgba(9,13,22,.24)'
+  }
+ },
+ {
+  id:'bajirao-mastani',
+  style:'bajirao',
+  title:'Bajirao Mastani',
+  year:2015,
+  decade:'2010s–2020s',
+  language:'Hindi',
+  difficulty:'Lite',
+  genres:['History','Romance'],
+  director:'Sanjay Leela Bhansali',
+  quote:'“Cheeteh ki chaal, baaz ki nazar aur Bajirao ki talwar par sandeh nahi karte.”',
+  scene:'./themes/bajirao-mastani.jpg?v=20261229-bg2',
+  vars:{
+   '--home-panel':'rgba(38,16,16,.86)',
+   '--home-panel-hover':'rgba(52,22,22,.94)',
+   '--home-poster-bg':'linear-gradient(155deg,rgba(46,18,18,.93),rgba(23,9,10,.96))',
+   '--home-border':'rgba(220,180,104,.54)',
+   '--home-border-inner':'rgba(242,208,138,.24)',
+   '--home-accent':'#deb86c',
+   '--home-accent-bright':'#f5d896',
+   '--home-accent-glow':'rgba(222,184,108,.32)',
+   '--home-cta-bg':'linear-gradient(135deg,#f5da8e 0%,#cca046 100%)',
+   '--home-cta-border':'#fae5ad',
+   '--home-cta-ink':'#24110b',
+   '--home-cta-sub':'rgba(36,17,11,.8)',
+   '--home-badge-bg':'rgba(36,15,15,.88)',
+   '--home-badge-ink':'#f0d49c',
+   '--home-live-dot':'#65e69a',
+   '--home-title-font':"'Marcellus SC','Cinzel',serif",
+   '--home-title-track':'-1px',
+   '--home-title-solid':'#f5d896',
+   '--home-title-grad':'linear-gradient(180deg,#fff2cc 0%,#e5be6a 58%,#a97b2c 100%)',
+   '--home-copy-color':'#f3eadc',
+   '--home-quote-color':'#fbe8be',
+   '--home-ring-color':'rgba(222,184,108,.48)',
+   '--home-ring-outer':'rgba(222,184,108,.09)',
+   '--home-ring-glow':'rgba(222,184,108,.2)',
+   '--home-tag-bg':'rgba(56,25,25,.9)',
+   '--home-tag-border':'rgba(220,180,104,.44)',
+   '--home-tag-ink':'#f7e6c4',
+   '--home-scrim-left':'rgba(22,8,8,.46)',
+   '--home-scrim-mid':'rgba(26,10,10,.12)',
+   '--home-scrim-right':'rgba(22,8,8,.22)'
+  }
+ },
+ {
+  id:'chennai-express',
+  style:'chennai',
+  title:'Chennai Express',
+  year:2013,
+  decade:'2010s–2020s',
+  language:'Hindi',
+  difficulty:'Lite',
+  genres:['Action','Comedy'],
+  director:'Rohit Shetty',
+  quote:'“Don\'t underestimate the power of a common man!”',
+  scene:'./themes/chennai-express.jpg?v=20261229-bg2',
+  vars:{
+   '--home-panel':'rgba(20,38,29,.86)',
+   '--home-panel-hover':'rgba(28,52,40,.94)',
+   '--home-poster-bg':'linear-gradient(155deg,rgba(24,45,34,.92),rgba(12,24,18,.96))',
+   '--home-border':'rgba(242,193,78,.54)',
+   '--home-border-inner':'rgba(255,215,112,.24)',
+   '--home-accent':'#f5be3b',
+   '--home-accent-bright':'#ffe07d',
+   '--home-accent-glow':'rgba(245,190,59,.34)',
+   '--home-cta-bg':'linear-gradient(135deg,#ffe066 0%,#efb224 100%)',
+   '--home-cta-border':'#fff0a6',
+   '--home-cta-ink':'#1f240c',
+   '--home-cta-sub':'rgba(31,36,12,.8)',
+   '--home-badge-bg':'rgba(22,42,32,.88)',
+   '--home-badge-ink':'#f6e5b0',
+   '--home-live-dot':'#65e69a',
+   '--home-title-font':"'Shrikhand','Berkshire Swash',serif",
+   '--home-title-track':'-0.6px',
+   '--home-title-solid':'#ffd54f',
+   '--home-title-grad':'linear-gradient(180deg,#ffef9e 0%,#f8be2e 58%,#d67c14 100%)',
+   '--home-copy-color':'#f0f5ef',
+   '--home-quote-color':'#fff1c4',
+   '--home-ring-color':'rgba(242,193,78,.48)',
+   '--home-ring-outer':'rgba(242,193,78,.09)',
+   '--home-ring-glow':'rgba(242,193,78,.2)',
+   '--home-tag-bg':'rgba(34,58,46,.9)',
+   '--home-tag-border':'rgba(242,193,78,.44)',
+   '--home-tag-ink':'#eef6ef',
+   '--home-scrim-left':'rgba(11,22,16,.44)',
+   '--home-scrim-mid':'rgba(14,28,20,.10)',
+   '--home-scrim-right':'rgba(11,22,16,.20)'
+  }
+ },
+ {
+  id:'devdas',
+  style:'devdas',
+  title:'Devdas',
+  year:2002,
+  decade:'2000s–2010s',
+  language:'Hindi',
+  difficulty:'Lite',
+  genres:['Romance','Drama'],
+  director:'Sanjay Leela Bhansali',
+  quote:'“Kaun kambakht bardaasht karne ko peeta hai...”',
+  scene:'./themes/devdas.jpg?v=20261229-bg2',
+  vars:{
+   '--home-panel':'rgba(40,14,24,.86)',
+   '--home-panel-hover':'rgba(56,19,34,.94)',
+   '--home-poster-bg':'linear-gradient(135deg,rgba(70,12,26,.93) 0%,rgba(44,14,34,.94) 52%,rgba(26,14,44,.96) 100%)',
+   '--home-border':'rgba(229,192,116,.54)',
+   '--home-border-inner':'rgba(246,216,146,.24)',
+   '--home-accent':'#e4be70',
+   '--home-accent-bright':'#fae09e',
+   '--home-accent-glow':'rgba(229,192,116,.34)',
+   '--home-cta-bg':'linear-gradient(135deg,#f6d98a 0%,#cfa046 100%)',
+   '--home-cta-border':'#fce8ad',
+   '--home-cta-ink':'#260c14',
+   '--home-cta-sub':'rgba(38,12,20,.8)',
+   '--home-badge-bg':'rgba(42,16,26,.88)',
+   '--home-badge-ink':'#f6dca4',
+   '--home-live-dot':'#65e69a',
+   '--home-title-font':"'Bodoni Moda','Playfair Display',serif",
+   '--home-title-track':'-1px',
+   '--home-title-solid':'#f7dea0',
+   '--home-title-grad':'linear-gradient(180deg,#fff3cc 0%,#e9c372 58%,#ad802e 100%)',
+   '--home-copy-color':'#f6ede4',
+   '--home-quote-color':'#ffeab8',
+   '--home-ring-color':'rgba(229,192,116,.46)',
+   '--home-ring-outer':'rgba(229,192,116,.09)',
+   '--home-ring-glow':'rgba(229,192,116,.2)',
+   '--home-tag-bg':'rgba(60,22,42,.88)',
+   '--home-tag-border':'rgba(229,192,116,.45)',
+   '--home-tag-ink':'#f9ead0',
+   '--home-scrim-left':'rgba(22,7,14,.46)',
+   '--home-scrim-mid':'rgba(24,10,20,.12)',
+   '--home-scrim-right':'rgba(20,9,24,.24)'
+  }
+ },
+ {
+  id:'dhoom',
+  style:'dhoom',
+  title:'Dhoom',
+  year:2004,
+  decade:'2000s–2010s',
+  language:'Hindi',
+  difficulty:'Lite',
+  genres:['Action','Thriller'],
+  director:'Sanjay Gadhvi',
+  quote:'“Dhoom machale!”',
+  scene:'./themes/dhoom.jpg?v=20261229-bg2',
+  vars:{
+   '--home-panel':'rgba(16,20,27,.86)',
+   '--home-panel-hover':'rgba(24,30,40,.94)',
+   '--home-poster-bg':'linear-gradient(155deg,rgba(24,29,38,.92),rgba(11,14,19,.96))',
+   '--home-border':'rgba(156,163,175,.48)',
+   '--home-border-inner':'rgba(239,35,60,.34)',
+   '--home-accent':'#ef233c',
+   '--home-accent-bright':'#f87171',
+   '--home-accent-glow':'rgba(239,35,60,.38)',
+   '--home-cta-bg':'linear-gradient(135deg,#ff334b 0%,#cc1428 100%)',
+   '--home-cta-border':'#ff7585',
+   '--home-cta-ink':'#ffffff',
+   '--home-cta-sub':'rgba(255,255,255,.85)',
+   '--home-badge-bg':'rgba(16,20,27,.88)',
+   '--home-badge-ink':'#cbd5e1',
+   '--home-live-dot':'#4ade80',
+   '--home-title-font':"'Racing Sans One','Orbitron',sans-serif",
+   '--home-title-track':'0px',
+   '--home-title-solid':'#f1f5f9',
+   '--home-title-grad':'linear-gradient(180deg,#ffffff 0%,#cbd5e1 55%,#7c8796 100%)',
+   '--home-copy-color':'#e2e8f0',
+   '--home-quote-color':'#ffffff',
+   '--home-ring-color':'rgba(203,213,225,.48)',
+   '--home-ring-outer':'rgba(239,35,60,.1)',
+   '--home-ring-glow':'rgba(239,35,60,.2)',
+   '--home-tag-bg':'rgba(30,36,46,.9)',
+   '--home-tag-border':'rgba(156,163,175,.42)',
+   '--home-tag-ink':'#f1f5f9',
+   '--home-scrim-left':'rgba(8,10,14,.46)',
+   '--home-scrim-mid':'rgba(10,13,18,.12)',
+   '--home-scrim-right':'rgba(8,10,14,.24)'
+  }
+ },
+ {
+  id:'hahk',
+  style:'hahk',
+  title:'Hum Aapke Hain Koun..!',
+  year:1994,
+  decade:'1990s–2000s',
+  language:'Hindi',
+  difficulty:'Lite',
+  genres:['Romance','Musical'],
+  director:'Sooraj Barjatya',
+  quote:'“Log kehte hain khoobsurat ladkiyan jab jhooth bolti hain, toh aur bhi khoobsurat lagti hain.”',
+  scene:'./themes/hahk.jpg?v=20261229-bg2',
+  vars:{
+   '--home-panel':'rgba(56,22,28,.86)',
+   '--home-panel-hover':'rgba(74,30,38,.94)',
+   '--home-poster-bg':'linear-gradient(155deg,rgba(68,25,34,.93),rgba(36,12,18,.96))',
+   '--home-border':'rgba(240,192,110,.52)',
+   '--home-border-inner':'rgba(255,218,144,.24)',
+   '--home-accent':'#f2be52',
+   '--home-accent-bright':'#ffe18e',
+   '--home-accent-glow':'rgba(242,190,82,.34)',
+   '--home-cta-bg':'linear-gradient(135deg,#ffe27a 0%,#e5ad3a 100%)',
+   '--home-cta-border':'#fff0ad',
+   '--home-cta-ink':'#2d1016',
+   '--home-cta-sub':'rgba(45,16,22,.8)',
+   '--home-badge-bg':'rgba(50,20,26,.88)',
+   '--home-badge-ink':'#fae0a8',
+   '--home-live-dot':'#65e69a',
+   '--home-title-font':"'Berkshire Swash','Playfair Display',serif",
+   '--home-title-track':'-0.6px',
+   '--home-title-solid':'#ffe7b0',
+   '--home-title-grad':'linear-gradient(180deg,#fff7dc 0%,#f7d68d 60%,#d8a248 100%)',
+   '--home-copy-color':'#faf0e6',
+   '--home-quote-color':'#fff1cf',
+   '--home-ring-color':'rgba(244,186,98,.48)',
+   '--home-ring-outer':'rgba(244,114,182,.1)',
+   '--home-ring-glow':'rgba(244,186,98,.24)',
+   '--home-tag-bg':'rgba(74,31,40,.9)',
+   '--home-tag-border':'rgba(240,192,110,.45)',
+   '--home-tag-ink':'#fcefd4',
+   '--home-scrim-left':'rgba(28,10,14,.44)',
+   '--home-scrim-mid':'rgba(32,12,16,.10)',
+   '--home-scrim-right':'rgba(28,10,14,.22)'
+  }
+ },
+ {
+  id:'jab-tak-hai-jaan',
+  style:'jthj',
+  title:'Jab Tak Hai Jaan',
+  year:2012,
+  decade:'2010s–2020s',
+  language:'Hindi',
+  difficulty:'Lite',
+  genres:['Romance','Drama'],
+  director:'Yash Chopra',
+  quote:'“Har ishq ka ek waqt hota hai...”',
+  scene:'./themes/jab-tak-hai-jaan.jpg?v=20261229-bg2',
+  vars:{
+   '--home-panel':'rgba(24,33,46,.86)',
+   '--home-panel-hover':'rgba(34,46,64,.94)',
+   '--home-poster-bg':'linear-gradient(155deg,rgba(31,42,58,.92),rgba(16,23,34,.96))',
+   '--home-border':'rgba(222,190,126,.5)',
+   '--home-border-inner':'rgba(242,216,158,.24)',
+   '--home-accent':'#e2bc72',
+   '--home-accent-bright':'#f6dca2',
+   '--home-accent-glow':'rgba(226,188,114,.3)',
+   '--home-cta-bg':'linear-gradient(135deg,#f6da8a 0%,#cfa64c 100%)',
+   '--home-cta-border':'#fce8b2',
+   '--home-cta-ink':'#1c170f',
+   '--home-cta-sub':'rgba(28,23,15,.8)',
+   '--home-badge-bg':'rgba(24,33,46,.88)',
+   '--home-badge-ink':'#f2d6a2',
+   '--home-live-dot':'#ef4444',
+   '--home-title-font':"'Great Vibes','Cormorant Garamond',cursive",
+   '--home-title-track':'0px',
+   '--home-title-solid':'#f2d594',
+   '--home-title-grad':'linear-gradient(180deg,#fff2cc 0%,#e5be70 60%,#b48836 100%)',
+   '--home-copy-color':'#edf2f7',
+   '--home-quote-color':'#f8ecd4',
+   '--home-ring-color':'rgba(226,188,114,.42)',
+   '--home-ring-outer':'rgba(186,210,234,.08)',
+   '--home-ring-glow':'rgba(226,188,114,.18)',
+   '--home-tag-bg':'rgba(36,49,66,.9)',
+   '--home-tag-border':'rgba(222,190,126,.42)',
+   '--home-tag-ink':'#edf2f7',
+   '--home-scrim-left':'rgba(11,16,24,.46)',
+   '--home-scrim-mid':'rgba(14,20,30,.12)',
+   '--home-scrim-right':'rgba(11,16,24,.22)'
+  }
+ },
+ {
+  id:'king',
+  style:'king',
+  title:'King',
+  year:2026,
+  decade:'2020s–Present',
+  language:'Hindi',
+  difficulty:'Lite',
+  genres:['Action','Thriller'],
+  director:'Siddharth Anand',
+  quote:'“Dar nahi, dehshat hoon.”',
+  scene:'./themes/king.jpg?v=20261229-bg2',
+  vars:{
+   '--home-panel':'rgba(18,20,24,.88)',
+   '--home-panel-hover':'rgba(28,30,36,.94)',
+   '--home-poster-bg':'linear-gradient(155deg,rgba(24,25,29,.93),rgba(11,12,15,.97))',
+   '--home-border':'rgba(218,182,108,.54)',
+   '--home-border-inner':'rgba(220,38,38,.28)',
+   '--home-accent':'#dc2626',
+   '--home-accent-bright':'#f2d28b',
+   '--home-accent-glow':'rgba(220,38,38,.38)',
+   '--home-cta-bg':'linear-gradient(135deg,#b91c1c 0%,#7f1d1d 100%)',
+   '--home-cta-border':'#ef4444',
+   '--home-cta-ink':'#fff1f2',
+   '--home-cta-sub':'rgba(255,241,242,.82)',
+   '--home-badge-bg':'rgba(44,14,16,.88)',
+   '--home-badge-ink':'#fca5a5',
+   '--home-live-dot':'#ef4444',
+   '--home-title-font':"'Anton','Oswald',sans-serif",
+   '--home-title-track':'-0.8px',
+   '--home-title-solid':'#dc2626',
+   '--home-title-grad':'linear-gradient(180deg,#ef4444 0%,#b91c1c 58%,#7f1d1d 100%)',
+   '--home-copy-color':'#e5e7eb',
+   '--home-quote-color':'#fecaca',
+   '--home-ring-color':'rgba(220,38,38,.52)',
+   '--home-ring-outer':'rgba(218,182,108,.1)',
+   '--home-ring-glow':'rgba(220,38,38,.24)',
+   '--home-tag-bg':'rgba(32,34,40,.9)',
+   '--home-tag-border':'rgba(218,182,108,.44)',
+   '--home-tag-ink':'#f3f4f6',
+   '--home-scrim-left':'rgba(8,9,12,.48)',
+   '--home-scrim-mid':'rgba(10,11,14,.14)',
+   '--home-scrim-right':'rgba(8,9,12,.24)'
+  }
+ },
+ {
+  id:'koi-mil-gaya',
+  style:'koi',
+  title:'Koi... Mil Gaya',
+  year:2003,
+  decade:'2000s–2010s',
+  language:'Hindi',
+  difficulty:'Lite',
+  genres:['Sci-Fi/Fantasy','Drama'],
+  director:'Rakesh Roshan',
+  quote:'“Jadoo!”',
+  scene:'./themes/koi-mil-gaya.jpg?v=20261229-bg2',
+  vars:{
+   '--home-panel':'rgba(14,28,44,.86)',
+   '--home-panel-hover':'rgba(20,40,62,.94)',
+   '--home-poster-bg':'linear-gradient(155deg,rgba(16,35,54,.92),rgba(8,19,32,.96))',
+   '--home-border':'rgba(96,195,255,.46)',
+   '--home-border-inner':'rgba(147,222,255,.22)',
+   '--home-accent':'#38bdf8',
+   '--home-accent-bright':'#93e4ff',
+   '--home-accent-glow':'rgba(56,189,248,.38)',
+   '--home-cta-bg':'linear-gradient(135deg,#60d8ff 0%,#1d9bf0 100%)',
+   '--home-cta-border':'#bae6fd',
+   '--home-cta-ink':'#061826',
+   '--home-cta-sub':'rgba(6,24,38,.8)',
+   '--home-badge-bg':'rgba(14,28,44,.88)',
+   '--home-badge-ink':'#bae6fd',
+   '--home-live-dot':'#38bdf8',
+   '--home-title-font':"'Orbitron','Chakra Petch',sans-serif",
+   '--home-title-track':'-0.6px',
+   '--home-title-solid':'#f0f9ff',
+   '--home-title-grad':'linear-gradient(180deg,#ffea99 0%,#f6c24c 60%,#cf8e20 100%)',
+   '--home-copy-color':'#e0f2fe',
+   '--home-quote-color':'#bae6fd',
+   '--home-ring-color':'rgba(96,216,255,.52)',
+   '--home-ring-outer':'rgba(56,189,248,.1)',
+   '--home-ring-glow':'rgba(56,189,248,.28)',
+   '--home-tag-bg':'rgba(22,44,66,.9)',
+   '--home-tag-border':'rgba(96,195,255,.42)',
+   '--home-tag-ink':'#e0f2fe',
+   '--home-scrim-left':'rgba(6,13,22,.46)',
+   '--home-scrim-mid':'rgba(8,18,30,.12)',
+   '--home-scrim-right':'rgba(6,13,22,.22)'
+  }
+ },
+ {
+  id:'krrish',
+  style:'krrish',
+  title:'Krrish',
+  year:2006,
+  decade:'2000s–2010s',
+  language:'Hindi',
+  difficulty:'Lite',
+  genres:['Action','Sci-Fi/Fantasy'],
+  director:'Rakesh Roshan',
+  quote:'“Krrish!”',
+  scene:'./themes/krrish.jpg?v=20261229-bg2',
+  vars:{
+   '--home-panel':'rgba(17,21,28,.86)',
+   '--home-panel-hover':'rgba(25,31,40,.94)',
+   '--home-poster-bg':'linear-gradient(155deg,rgba(24,29,37,.92),rgba(11,14,19,.96))',
+   '--home-border':'rgba(203,213,225,.54)',
+   '--home-border-inner':'rgba(239,68,68,.24)',
+   '--home-accent':'#cbd5e1',
+   '--home-accent-bright':'#f8fafc',
+   '--home-accent-glow':'rgba(239,68,68,.3)',
+   '--home-cta-bg':'linear-gradient(135deg,#f1f5f9 0%,#94a3b8 100%)',
+   '--home-cta-border':'#ffffff',
+   '--home-cta-ink':'#0f172a',
+   '--home-cta-sub':'rgba(15,23,42,.8)',
+   '--home-badge-bg':'rgba(17,21,28,.88)',
+   '--home-badge-ink':'#e2e8f0',
+   '--home-live-dot':'#4ade80',
+   '--home-title-font':"'Chakra Petch','Plus Jakarta Sans',sans-serif",
+   '--home-title-track':'-0.8px',
+   '--home-title-solid':'#f8fafc',
+   '--home-title-grad':'linear-gradient(180deg,#ffffff 0%,#cbd5e1 55%,#7c8796 100%)',
+   '--home-copy-color':'#e2e8f0',
+   '--home-quote-color':'#f8fafc',
+   '--home-ring-color':'rgba(226,232,240,.52)',
+   '--home-ring-outer':'rgba(239,68,68,.09)',
+   '--home-ring-glow':'rgba(239,68,68,.22)',
+   '--home-tag-bg':'rgba(30,36,46,.9)',
+   '--home-tag-border':'rgba(203,213,225,.42)',
+   '--home-tag-ink':'#f1f5f9',
+   '--home-scrim-left':'rgba(8,10,14,.46)',
+   '--home-scrim-mid':'rgba(10,13,18,.12)',
+   '--home-scrim-right':'rgba(8,10,14,.22)'
+  }
+ },
+ {
+  id:'lagaan',
+  style:'lagaan',
+  title:'Lagaan',
+  year:2001,
+  decade:'2000s–2010s',
+  language:'Hindi',
+  difficulty:'Lite',
+  genres:['Drama','Musical'],
+  director:'Ashutosh Gowariker',
+  quote:'“Shart manzoor hai!”',
+  scene:'./themes/lagaan.jpg?v=20261229-bg2',
+  vars:{
+   '--home-panel':'rgba(46,32,20,.88)',
+   '--home-panel-hover':'rgba(62,44,27,.94)',
+   '--home-poster-bg':'linear-gradient(155deg,rgba(58,39,24,.94),rgba(30,20,12,.97))',
+   '--home-border':'rgba(218,176,98,.52)',
+   '--home-border-inner':'rgba(240,202,126,.22)',
+   '--home-accent':'#dca648',
+   '--home-accent-bright':'#f6cf78',
+   '--home-accent-glow':'rgba(220,166,72,.32)',
+   '--home-cta-bg':'linear-gradient(135deg,#f6c860 0%,#cf9228 100%)',
+   '--home-cta-border':'#ffe094',
+   '--home-cta-ink':'#241608',
+   '--home-cta-sub':'rgba(36,22,8,.8)',
+   '--home-badge-bg':'rgba(40,28,17,.88)',
+   '--home-badge-ink':'#f2d498',
+   '--home-live-dot':'#65e69a',
+   '--home-title-font':"'Arvo','Playfair Display',serif",
+   '--home-title-track':'-0.4px',
+   '--home-title-solid':'#f4c562',
+   '--home-title-grad':'linear-gradient(180deg,#ffdf8e 0%,#e2a83c 60%,#a8711c 100%)',
+   '--home-copy-color':'#f2e8d8',
+   '--home-quote-color':'#fbe8be',
+   '--home-ring-color':'rgba(218,176,98,.46)',
+   '--home-ring-outer':'rgba(218,176,98,.08)',
+   '--home-ring-glow':'rgba(218,176,98,.18)',
+   '--home-tag-bg':'rgba(66,46,28,.9)',
+   '--home-tag-border':'rgba(218,176,98,.44)',
+   '--home-tag-ink':'#f7e6c4',
+   '--home-scrim-left':'rgba(24,16,9,.44)',
+   '--home-scrim-mid':'rgba(28,19,11,.10)',
+   '--home-scrim-right':'rgba(24,16,9,.20)'
+  }
+ },
+ {
+  id:'padmaavat',
+  style:'padmaavat',
+  title:'Padmaavat',
+  year:2018,
+  decade:'2010s–2020s',
+  language:'Hindi',
+  difficulty:'Lite',
+  genres:['History','Drama'],
+  director:'Sanjay Leela Bhansali',
+  quote:'“Rajputi kangan mein utni hi taqat hai jitni Rajputi talwar mein.”',
+  scene:'./themes/padmaavat.jpg?v=20261229-bg2',
+  vars:{
+   '--home-panel':'rgba(46,16,18,.88)',
+   '--home-panel-hover':'rgba(64,22,25,.94)',
+   '--home-poster-bg':'linear-gradient(155deg,rgba(56,19,22,.93),rgba(28,9,11,.97))',
+   '--home-border':'rgba(228,188,108,.56)',
+   '--home-border-inner':'rgba(246,214,144,.26)',
+   '--home-accent':'#e2ba68',
+   '--home-accent-bright':'#f8db98',
+   '--home-accent-glow':'rgba(226,186,104,.34)',
+   '--home-cta-bg':'linear-gradient(135deg,#f6d98a 0%,#cf9f42 100%)',
+   '--home-cta-border':'#fce8ad',
+   '--home-cta-ink':'#260c0e',
+   '--home-cta-sub':'rgba(38,12,14,.8)',
+   '--home-badge-bg':'rgba(42,14,16,.88)',
+   '--home-badge-ink':'#f5d89a',
+   '--home-live-dot':'#65e69a',
+   '--home-title-font':"'Yatra One','Rozha One',serif",
+   '--home-title-track':'-0.8px',
+   '--home-title-solid':'#f5d896',
+   '--home-title-grad':'linear-gradient(180deg,#fff2cc 0%,#e5be6a 58%,#ac7b28 100%)',
+   '--home-copy-color':'#f6ede2',
+   '--home-quote-color':'#ffe8b4',
+   '--home-ring-color':'rgba(228,188,108,.48)',
+   '--home-ring-outer':'rgba(228,188,108,.09)',
+   '--home-ring-glow':'rgba(228,188,108,.2)',
+   '--home-tag-bg':'rgba(68,24,27,.9)',
+   '--home-tag-border':'rgba(228,188,108,.45)',
+   '--home-tag-ink':'#f8e8c8',
+   '--home-scrim-left':'rgba(24,8,10,.46)',
+   '--home-scrim-mid':'rgba(28,10,12,.12)',
+   '--home-scrim-right':'rgba(24,8,10,.22)'
+  }
+ },
+ {
+  id:'ramayana-part1',
+  style:'ramayana',
+  title:'Ramayana: Part 1',
+  year:2026,
+  decade:'2020s–Present',
+  language:'Hindi',
+  difficulty:'Lite',
+  genres:['Action','Drama'],
+  director:'Nitesh Tiwari',
+  quote:'“Where Dharma stands, victory follows.”',
+  scene:'./themes/ramayana-part1.jpg?v=20261231-bg4',
+  vars:{
+   '--home-panel':'rgba(28,23,18,.88)',
+   '--home-panel-hover':'rgba(40,33,26,.94)',
+   '--home-poster-bg':'linear-gradient(155deg,rgba(34,28,22,.94),rgba(16,13,10,.97))',
+   '--home-border':'rgba(218,182,108,.56)',
+   '--home-border-inner':'rgba(242,210,136,.24)',
+   '--home-accent':'#e2b862',
+   '--home-accent-bright':'#fae09e',
+   '--home-accent-glow':'rgba(226,184,98,.34)',
+   '--home-cta-bg':'linear-gradient(135deg,#f6d98a 0%,#c7983e 100%)',
+   '--home-cta-border':'#fce8ad',
+   '--home-cta-ink':'#1f170c',
+   '--home-cta-sub':'rgba(31,23,12,.8)',
+   '--home-badge-bg':'rgba(28,23,18,.88)',
+   '--home-badge-ink':'#f2d698',
+   '--home-live-dot':'#65e69a',
+   '--home-title-font':"'Cinzel','Cormorant Garamond',serif",
+   '--home-title-track':'-0.8px',
+   '--home-title-solid':'#f2d088',
+   '--home-title-grad':'linear-gradient(180deg,#fff0c2 0%,#e2b65c 58%,#a47824 100%)',
+   '--home-copy-color':'#f2eadc',
+   '--home-quote-color':'#fbe8be',
+   '--home-ring-color':'rgba(226,184,98,.5)',
+   '--home-ring-outer':'rgba(226,184,98,.09)',
+   '--home-ring-glow':'rgba(245,158,11,.22)',
+   '--home-tag-bg':'rgba(44,36,28,.9)',
+   '--home-tag-border':'rgba(218,182,108,.44)',
+   '--home-tag-ink':'#f5e8cc',
+   '--home-scrim-left':'rgba(14,11,8,.46)',
+   '--home-scrim-mid':'rgba(18,14,10,.12)',
+   '--home-scrim-right':'rgba(14,11,8,.22)'
+  }
+ },
+ {
+  id:'rockstar',
+  style:'rockstar',
+  title:'Rockstar',
+  year:2011,
+  decade:'2010s–2020s',
+  language:'Hindi',
+  difficulty:'Lite',
+  genres:['Musical','Drama'],
+  director:'Imtiaz Ali',
+  quote:'“Pata hai, yahan se bahut door, galat aur sahi ke paar, ek maidan hai...”',
+  scene:'./themes/rockstar.jpg?v=20261229-bg2',
+  vars:{
+   '--home-panel':'rgba(26,17,16,.86)',
+   '--home-panel-hover':'rgba(38,24,22,.94)',
+   '--home-poster-bg':'linear-gradient(155deg,rgba(36,18,16,.93),rgba(17,9,9,.96))',
+   '--home-border':'rgba(226,158,110,.44)',
+   '--home-border-inner':'rgba(239,68,68,.26)',
+   '--home-accent':'#ef4444',
+   '--home-accent-bright':'#fb923c',
+   '--home-accent-glow':'rgba(239,68,68,.38)',
+   '--home-cta-bg':'linear-gradient(135deg,#f97316 0%,#dc2626 100%)',
+   '--home-cta-border':'#fdba74',
+   '--home-cta-ink':'#fff7ed',
+   '--home-cta-sub':'rgba(255,247,237,.84)',
+   '--home-badge-bg':'rgba(36,16,16,.88)',
+   '--home-badge-ink':'#fed7aa',
+   '--home-live-dot':'#ef4444',
+   '--home-title-font':"'Permanent Marker','Kaushan Script',cursive",
+   '--home-title-track':'-0.4px',
+   '--home-title-solid':'#f9e2c4',
+   '--home-title-grad':'linear-gradient(180deg,#fff3e0 0%,#f6d4a8 65%,#d9a878 100%)',
+   '--home-copy-color':'#f2e6dc',
+   '--home-quote-color':'#fde8cc',
+   '--home-ring-color':'rgba(239,68,68,.5)',
+   '--home-ring-outer':'rgba(249,115,22,.09)',
+   '--home-ring-glow':'rgba(239,68,68,.24)',
+   '--home-tag-bg':'rgba(44,24,22,.9)',
+   '--home-tag-border':'rgba(226,158,110,.42)',
+   '--home-tag-ink':'#fdecd8',
+   '--home-scrim-left':'rgba(14,8,8,.46)',
+   '--home-scrim-mid':'rgba(18,10,10,.12)',
+   '--home-scrim-right':'rgba(14,8,8,.24)'
+  }
+ },
+ {
+  id:'sultan',
+  style:'sultan',
+  title:'Sultan',
+  year:2016,
+  decade:'2010s–2020s',
+  language:'Hindi',
+  difficulty:'Lite',
+  genres:['Action','Drama'],
+  director:'Ali Abbas Zafar',
+  quote:'“Koi tumhe tab tak nahi hara sakta jab tak tum khud se na haar jao.”',
+  scene:'./themes/sultan.jpg?v=20261229-bg2',
+  vars:{
+   '--home-panel':'rgba(34,26,18,.88)',
+   '--home-panel-hover':'rgba(48,37,26,.94)',
+   '--home-poster-bg':'linear-gradient(155deg,rgba(42,32,21,.93),rgba(20,15,10,.96))',
+   '--home-border':'rgba(226,188,112,.52)',
+   '--home-border-inner':'rgba(246,214,142,.22)',
+   '--home-accent':'#e4b65c',
+   '--home-accent-bright':'#f7d98e',
+   '--home-accent-glow':'rgba(228,182,92,.32)',
+   '--home-cta-bg':'linear-gradient(135deg,#f8d474 0%,#d8a238 100%)',
+   '--home-cta-border':'#ffe8a6',
+   '--home-cta-ink':'#21170b',
+   '--home-cta-sub':'rgba(33,23,11,.8)',
+   '--home-badge-bg':'rgba(34,26,18,.88)',
+   '--home-badge-ink':'#f2d698',
+   '--home-live-dot':'#65e69a',
+   '--home-title-font':"'Black Ops One','Oswald',sans-serif",
+   '--home-title-track':'-0.4px',
+   '--home-title-solid':'#f5d68e',
+   '--home-title-grad':'linear-gradient(180deg,#ffefc2 0%,#e5b962 60%,#b28228 100%)',
+   '--home-copy-color':'#f2e9dc',
+   '--home-quote-color':'#fbe8be',
+   '--home-ring-color':'rgba(228,182,92,.48)',
+   '--home-ring-outer':'rgba(228,182,92,.08)',
+   '--home-ring-glow':'rgba(228,182,92,.18)',
+   '--home-tag-bg':'rgba(50,38,26,.9)',
+   '--home-tag-border':'rgba(226,188,112,.42)',
+   '--home-tag-ink':'#f6e8cc',
+   '--home-scrim-left':'rgba(18,13,8,.44)',
+   '--home-scrim-mid':'rgba(22,16,10,.10)',
+   '--home-scrim-right':'rgba(18,13,8,.20)'
+  }
+ },
+ {
+  id:'swades',
+  style:'swades',
+  title:'Swades',
+  year:2004,
+  decade:'2000s–2010s',
+  language:'Hindi',
+  difficulty:'Lite',
+  genres:['Drama','Musical'],
+  director:'Ashutosh Gowariker',
+  quote:'“Main nahi maanta hamara desh duniya ka sabse mahaan desh hai...”',
+  scene:'./themes/swades.jpg?v=20261231-bg3',
+  vars:{
+   '--home-panel':'rgba(20,27,38,.88)',
+   '--home-panel-hover':'rgba(28,38,54,.94)',
+   '--home-poster-bg':'linear-gradient(155deg,rgba(25,35,50,.93),rgba(13,19,28,.96))',
+   '--home-border':'rgba(226,184,114,.5)',
+   '--home-border-inner':'rgba(246,212,148,.22)',
+   '--home-accent':'#ebb85c',
+   '--home-accent-bright':'#fae09e',
+   '--home-accent-glow':'rgba(235,184,92,.32)',
+   '--home-cta-bg':'linear-gradient(135deg,#f8d678 0%,#d9a038 100%)',
+   '--home-cta-border':'#ffeba8',
+   '--home-cta-ink':'#1f160a',
+   '--home-cta-sub':'rgba(31,22,10,.8)',
+   '--home-badge-bg':'rgba(20,27,38,.88)',
+   '--home-badge-ink':'#f2d6a0',
+   '--home-live-dot':'#65e69a',
+   '--home-title-font':"'Fraunces','Playfair Display',serif",
+   '--home-title-track':'-0.8px',
+   '--home-title-solid':'#f5dfb0',
+   '--home-title-grad':'linear-gradient(180deg,#fff3d4 0%,#ebc67a 58%,#b88a34 100%)',
+   '--home-copy-color':'#eef1f6',
+   '--home-quote-color':'#fbecc9',
+   '--home-ring-color':'rgba(235,184,92,.44)',
+   '--home-ring-outer':'rgba(235,184,92,.08)',
+   '--home-ring-glow':'rgba(255,198,88,.18)',
+   '--home-tag-bg':'rgba(32,42,58,.9)',
+   '--home-tag-border':'rgba(226,184,114,.42)',
+   '--home-tag-ink':'#eef1f6',
+   '--home-scrim-left':'rgba(10,14,21,.46)',
+   '--home-scrim-mid':'rgba(12,18,27,.12)',
+   '--home-scrim-right':'rgba(10,14,21,.22)'
+  }
+ },
+ {
+  id:'wanted',
+  style:'wanted',
+  title:'Wanted',
+  year:2009,
+  decade:'2000s–2010s',
+  language:'Hindi',
+  difficulty:'Lite',
+  genres:['Action','Thriller'],
+  director:'Prabhu Deva',
+  quote:'“Ek baar jo maine commitment kar di, uske baad toh main khud ki bhi nahi sunta.”',
+  scene:'./themes/wanted.jpg?v=20261231-bg3',
+  vars:{
+   '--home-panel':'rgba(22,23,25,.88)',
+   '--home-panel-hover':'rgba(32,34,37,.94)',
+   '--home-poster-bg':'linear-gradient(155deg,rgba(29,30,32,.93),rgba(14,15,16,.97))',
+   '--home-border':'rgba(161,161,170,.48)',
+   '--home-border-inner':'rgba(249,115,22,.26)',
+   '--home-accent':'#f97316',
+   '--home-accent-bright':'#fb923c',
+   '--home-accent-glow':'rgba(249,115,22,.36)',
+   '--home-cta-bg':'linear-gradient(135deg,#f97316 0%,#c2410c 100%)',
+   '--home-cta-border':'#fdba74',
+   '--home-cta-ink':'#1c0d04',
+   '--home-cta-sub':'rgba(28,13,4,.82)',
+   '--home-badge-bg':'rgba(24,25,27,.88)',
+   '--home-badge-ink':'#fdba74',
+   '--home-live-dot':'#65e69a',
+   '--home-title-font':"'Stardos Stencil','Black Ops One',sans-serif",
+   '--home-title-track':'-0.4px',
+   '--home-title-solid':'#e4e4e7',
+   '--home-title-grad':'linear-gradient(180deg,#fb923c 0%,#ea580c 58%,#9a3412 100%)',
+   '--home-copy-color':'#e4e4e7',
+   '--home-quote-color':'#fed7aa',
+   '--home-ring-color':'rgba(161,161,170,.48)',
+   '--home-ring-outer':'rgba(249,115,22,.09)',
+   '--home-ring-glow':'rgba(249,115,22,.2)',
+   '--home-tag-bg':'rgba(39,39,42,.9)',
+   '--home-tag-border':'rgba(161,161,170,.42)',
+   '--home-tag-ink':'#f4f4f5',
+   '--home-scrim-left':'rgba(10,11,12,.46)',
+   '--home-scrim-mid':'rgba(12,13,15,.12)',
+   '--home-scrim-right':'rgba(10,11,12,.24)'
+  }
+ },
+ {
+  id:'znmd',
+  style:'znmd',
+  title:'Zindagi Na Milegi Dobara',
+  year:2011,
+  decade:'2010s–2020s',
+  language:'Hindi',
+  difficulty:'Lite',
+  genres:['Drama','Comedy'],
+  director:'Zoya Akhtar',
+  quote:'“Seize the day, my friend...”',
+  scene:'./themes/znmd.jpg?v=20261231-bg3',
+  vars:{
+   '--home-panel':'rgba(26,39,54,.84)',
+   '--home-panel-hover':'rgba(36,54,74,.92)',
+   '--home-poster-bg':'linear-gradient(155deg,rgba(31,48,66,.92),rgba(17,27,39,.96))',
+   '--home-border':'rgba(235,194,110,.5)',
+   '--home-border-inner':'rgba(250,218,146,.22)',
+   '--home-accent':'#f2bf58',
+   '--home-accent-bright':'#ffe094',
+   '--home-accent-glow':'rgba(242,191,88,.32)',
+   '--home-cta-bg':'linear-gradient(135deg,#ffd66b 0%,#e5a938 100%)',
+   '--home-cta-border':'#ffeba8',
+   '--home-cta-ink':'#1f170a',
+   '--home-cta-sub':'rgba(31,23,10,.8)',
+   '--home-badge-bg':'rgba(26,39,54,.88)',
+   '--home-badge-ink':'#f5e4be',
+   '--home-live-dot':'#65e69a',
+   '--home-title-font':"'DM Serif Display','Playfair Display',serif",
+   '--home-title-track':'-0.8px',
+   '--home-title-solid':'#f7c866',
+   '--home-title-grad':'linear-gradient(180deg,#fff7e0 0%,#f5e4be 60%,#d8b878 100%)',
+   '--home-copy-color':'#eef3f8',
+   '--home-quote-color':'#fff1d0',
+   '--home-ring-color':'rgba(242,191,88,.48)',
+   '--home-ring-outer':'rgba(242,191,88,.08)',
+   '--home-ring-glow':'rgba(242,191,88,.18)',
+   '--home-tag-bg':'rgba(40,58,78,.9)',
+   '--home-tag-border':'rgba(235,194,110,.42)',
+   '--home-tag-ink':'#eef3f8',
+   '--home-scrim-left':'rgba(12,20,30,.42)',
+   '--home-scrim-mid':'rgba(15,24,36,.08)',
+   '--home-scrim-right':'rgba(12,20,30,.18)'
+  }
+ },
 ];
-const HOME_THEME_QUEUE_KEY='cineCharadesThemeQueueV2';
+const HOME_THEME_QUEUE_KEY='cineCharadesThemeQueueV3';
 function shuffledThemeIndices(excludeIdx){
  const arr=Array.from({length:HOME_THEMES.length},(_,i)=>i);
  for(let i=arr.length-1;i>0;i--){
@@ -864,6 +1674,10 @@ function writeStoredValue(k,v){
  try{sessionStorage.setItem(k,v)}catch(e){}
 }
 function pickInitialHomeThemeIndex(){
+ try{
+  const qp=new URLSearchParams(location.search).get('theme');
+  if(qp){const idx=HOME_THEMES.findIndex(t=>t.id===qp);if(idx>=0)return idx;}
+ }catch(e){}
  const prevStored=readStoredValue(HOME_THEME_KEY);
  const prevRaw=prevStored===null?-1:Number(prevStored);
  const prev=Number.isInteger(prevRaw)&&prevRaw>=0&&prevRaw<HOME_THEMES.length?prevRaw:-1;
@@ -907,6 +1721,148 @@ function posterMedallionMarkup(t){
    <path d="M18 170 A120 120 0 0 1 130 10" stroke="#5be0ff" stroke-opacity=".45" stroke-width="2" stroke-linecap="round"/>
   </svg></div>`;
  }
+ if(t.style==='baadshah'){
+  const segs=Array.from({length:24},(_,i)=>{
+   const a0=(i*15-90)*Math.PI/180,a1=((i+1)*15-90)*Math.PI/180;
+   const r1=98,r2=118,x0=130+r1*Math.cos(a0),y0=130+r1*Math.sin(a0),x1=130+r2*Math.cos(a0),y1=130+r2*Math.sin(a0);
+   const x2=130+r2*Math.cos(a1),y2=130+r2*Math.sin(a1),x3=130+r1*Math.cos(a1),y3=130+r1*Math.sin(a1);
+   const fill=i%2===0?'rgba(185,28,28,.55)':'rgba(15,23,42,.72)';
+   return `<path d="M${x0.toFixed(1)} ${y0.toFixed(1)} L${x1.toFixed(1)} ${y1.toFixed(1)} A${r2} ${r2} 0 0 1 ${x2.toFixed(1)} ${y2.toFixed(1)} L${x3.toFixed(1)} ${y3.toFixed(1)} A${r1} ${r1} 0 0 0 ${x0.toFixed(1)} ${y0.toFixed(1)} Z" fill="${fill}" stroke="#f2be42" stroke-opacity=".62" stroke-width=".9"/>`;
+  }).join('');
+  return `<div class="poster-medallion" aria-hidden="true"><svg viewBox="0 0 260 260" fill="none">
+   ${segs}
+   <circle cx="130" cy="130" r="122" stroke="#ffe082" stroke-opacity=".68" stroke-width="2"/>
+   <circle cx="130" cy="130" r="95" stroke="#f2be42" stroke-opacity=".65" stroke-width="1.6"/>
+   <path d="M130 2 V26 M130 234 V258 M2 130 H26 M234 130 H258" stroke="#ffe082" stroke-opacity=".65" stroke-width="1.8"/>
+  </svg></div>`;
+ }
+ if(t.style==='chennai'){
+  const ties=Array.from({length:36},(_,i)=>{
+   const a=i*10*Math.PI/180,x1=130+104*Math.cos(a),y1=130+104*Math.sin(a),x2=130+118*Math.cos(a),y2=130+118*Math.sin(a);
+   return `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="#ffe07d" stroke-opacity=".46" stroke-width="2.2"/>`;
+  }).join('');
+  return `<div class="poster-medallion" aria-hidden="true"><svg viewBox="0 0 260 260" fill="none">
+   ${ties}
+   <circle cx="130" cy="130" r="118" stroke="#f5be3b" stroke-opacity=".65" stroke-width="1.8"/>
+   <circle cx="130" cy="130" r="105" stroke="#ffe07d" stroke-opacity=".65" stroke-width="1.6"/>
+   <circle cx="130" cy="130" r="94" stroke="#f5be3b" stroke-opacity=".26" stroke-width="1"/>
+  </svg></div>`;
+ }
+ if(t.style==='devdas'||t.style==='padmaavat'||t.style==='hahk'){
+  const c=t.vars['--home-accent-bright']||'#fae09e';
+  const petals=Array.from({length:24},(_,i)=>{
+   const a=i*15*Math.PI/180,am=(i+0.5)*15*Math.PI/180,a1=(i+1)*15*Math.PI/180;
+   const rIn=108,rOut=124;
+   const x0=130+rIn*Math.cos(a),y0=130+rIn*Math.sin(a),xm=130+rOut*Math.cos(am),ym=130+rOut*Math.sin(am),x1=130+rIn*Math.cos(a1),y1=130+rIn*Math.sin(a1);
+   return `<path d="M${x0.toFixed(1)} ${y0.toFixed(1)} Q${xm.toFixed(1)} ${ym.toFixed(1)} ${x1.toFixed(1)} ${y1.toFixed(1)}" stroke="${c}" stroke-opacity=".62" stroke-width="1.35" fill="${c}" fill-opacity=".12"/>`;
+  }).join('');
+  const stainedGlow=t.style==='devdas'
+   ?`<defs><radialGradient id="devdas-jewel" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#f59e0b" stop-opacity=".26"/><stop offset="48%" stop-color="#be123c" stop-opacity=".24"/><stop offset="78%" stop-color="#4338ca" stop-opacity=".22"/><stop offset="100%" stop-color="#0f0a18" stop-opacity="0"/></radialGradient></defs><circle cx="130" cy="130" r="106" fill="url(#devdas-jewel)"/>`
+   :(t.style==='hahk'
+    ?`<defs><radialGradient id="hahk-lotus" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#fde047" stop-opacity=".22"/><stop offset="48%" stop-color="#f43f5e" stop-opacity=".24"/><stop offset="82%" stop-color="#ec4899" stop-opacity=".12"/><stop offset="100%" stop-color="#000" stop-opacity="0"/></radialGradient></defs><circle cx="130" cy="130" r="118" fill="url(#hahk-lotus)"/>`
+    :'');
+  const innerScroll=t.style==='padmaavat'?Array.from({length:16},(_,i)=>{
+   const a=i*22.5*Math.PI/180;
+   return `<circle cx="${(130+102*Math.cos(a)).toFixed(1)}" cy="${(130+102*Math.sin(a)).toFixed(1)}" r="2.2" fill="${c}" fill-opacity=".62"/>`;
+  }).join(''):'';
+  return `<div class="poster-medallion" aria-hidden="true"><svg viewBox="0 0 260 260" fill="none">
+   ${stainedGlow}${petals}${innerScroll}
+   <circle cx="130" cy="130" r="108" stroke="${c}" stroke-opacity=".68" stroke-width="1.7"/>
+   <circle cx="130" cy="130" r="96" stroke="${c}" stroke-opacity=".42" stroke-width="1.1" stroke-dasharray="4 4"/>
+  </svg></div>`;
+ }
+ if(t.style==='dhoom'||t.style==='krrish'){
+  const c=t.style==='dhoom'?'#cbd5e1':'#e2e8f0';
+  const ticks=Array.from({length:48},(_,i)=>{
+   const a=i*7.5*Math.PI/180,r1=i%4===0?106:112,r2=120;
+   const isRed=t.style==='dhoom'&&i>=36&&i<=45;
+   return `<line x1="${(130+r1*Math.cos(a)).toFixed(1)}" y1="${(130+r1*Math.sin(a)).toFixed(1)}" x2="${(130+r2*Math.cos(a)).toFixed(1)}" y2="${(130+r2*Math.sin(a)).toFixed(1)}" stroke="${isRed?'#ef233c':c}" stroke-opacity="${isRed?'.85':i%4===0?'.72':'.32'}" stroke-width="${i%4===0?'2':'1.1'}"/>`;
+  }).join('');
+  const starburst=t.style==='krrish'?Array.from({length:24},(_,i)=>{
+   const a=i*15*Math.PI/180;
+   return `<line x1="${(130+62*Math.cos(a)).toFixed(1)}" y1="${(130+62*Math.sin(a)).toFixed(1)}" x2="${(130+128*Math.cos(a)).toFixed(1)}" y2="${(130+128*Math.sin(a)).toFixed(1)}" stroke="#e2e8f0" stroke-opacity="${i%2===0?'.12':'.05'}" stroke-width="1"/>`;
+  }).join(''):'';
+  const halo=t.style==='krrish'?`<circle cx="130" cy="130" r="103" stroke="#ef4444" stroke-opacity=".42" stroke-width="6" style="filter:blur(4px)"/>`:'';
+  return `<div class="poster-medallion" aria-hidden="true"><svg viewBox="0 0 260 260" fill="none">
+   ${starburst}${halo}${ticks}
+   <circle cx="130" cy="130" r="122" stroke="${c}" stroke-opacity=".68" stroke-width="2.2"/>
+   <circle cx="130" cy="130" r="102" stroke="${t.style==='dhoom'?'#ef233c':'#f87171'}" stroke-opacity=".65" stroke-width="1.6"/>
+  </svg></div>`;
+ }
+ if(t.style==='king'||t.style==='wanted'){
+  const col=t.style==='king'?'#dc2626':'#a1a1aa',rim=t.style==='king'?'#f2d28b':'#d4d4d8';
+  const notches=Array.from({length:8},(_,i)=>{
+   const a=i*45*Math.PI/180;
+   return `<line x1="${(130+102*Math.cos(a)).toFixed(1)}" y1="${(130+102*Math.sin(a)).toFixed(1)}" x2="${(130+122*Math.cos(a)).toFixed(1)}" y2="${(130+122*Math.sin(a)).toFixed(1)}" stroke="${rim}" stroke-opacity=".75" stroke-width="3"/>`;
+  }).join('');
+  const flare=t.style==='king'?`<defs><linearGradient id="king-flare" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#ef4444" stop-opacity="0"/><stop offset="50%" stop-color="#ef4444" stop-opacity=".75"/><stop offset="100%" stop-color="#ef4444" stop-opacity="0"/></linearGradient></defs><rect x="0" y="128" width="260" height="4" fill="url(#king-flare)" style="filter:blur(2px)"/>`:'';
+  return `<div class="poster-medallion" aria-hidden="true"><svg viewBox="0 0 260 260" fill="none">
+   ${flare}
+   <circle cx="130" cy="130" r="122" stroke="${rim}" stroke-opacity=".65" stroke-width="2.2"/>
+   <circle cx="130" cy="130" r="108" stroke="${col}" stroke-opacity=".7" stroke-width="2" stroke-dasharray="16 6"/>
+   ${notches}
+   <path d="M130 2 V34 M130 226 V258 M2 130 H34 M226 130 H258" stroke="#ef4444" stroke-opacity=".78" stroke-width="2"/>
+  </svg></div>`;
+ }
+ if(t.style==='koi'){
+  return `<div class="poster-medallion" aria-hidden="true"><svg viewBox="0 0 260 260" fill="none">
+   <circle cx="130" cy="130" r="122" stroke="#60d8ff" stroke-opacity=".55" stroke-width="2"/>
+   <circle cx="130" cy="130" r="108" stroke="#bae6fd" stroke-opacity=".35" stroke-width="1.2" stroke-dasharray="6 6"/>
+   <circle cx="130" cy="130" r="94" stroke="#38bdf8" stroke-opacity=".22" stroke-width="1"/>
+  </svg></div>`;
+ }
+ if(t.style==='ramayana'){
+  const ticks=Array.from({length:36},(_,i)=>{
+   const a=i*10*Math.PI/180;
+   return `<line x1="${(130+110*Math.cos(a)).toFixed(1)}" y1="${(130+110*Math.sin(a)).toFixed(1)}" x2="${(130+121*Math.cos(a)).toFixed(1)}" y2="${(130+121*Math.sin(a)).toFixed(1)}" stroke="#fae09e" stroke-opacity=".46" stroke-width="1.2"/>`;
+  }).join('');
+  return `<div class="poster-medallion" aria-hidden="true"><svg viewBox="0 0 260 260" fill="none">
+   ${ticks}
+   <circle cx="130" cy="130" r="122" stroke="#e2b862" stroke-opacity=".52" stroke-width="1.6"/>
+   <circle cx="130" cy="130" r="108" stroke="#fae09e" stroke-opacity=".74" stroke-width="2"/>
+   <path d="M130 0 L137 22 L130 16 L123 22 Z M130 260 L137 238 L130 244 L123 238 Z M0 130 L22 123 L16 130 L22 137 Z M260 130 L238 123 L244 130 L238 137 Z" fill="#fae09e" fill-opacity=".82"/>
+  </svg></div>`;
+ }
+ if(t.style==='rockstar'){
+  const bars=Array.from({length:72},(_,i)=>{
+   const a=i*5*Math.PI/180,amp=3+Math.abs(Math.sin(i*0.65)*14+Math.cos(i*0.35)*6);
+   return `<line x1="${(130+(106-amp*0.5)*Math.cos(a)).toFixed(1)}" y1="${(130+(106-amp*0.5)*Math.sin(a)).toFixed(1)}" x2="${(130+(106+amp*0.7)*Math.cos(a)).toFixed(1)}" y2="${(130+(106+amp*0.7)*Math.sin(a)).toFixed(1)}" stroke="#f97316" stroke-opacity=".48" stroke-width="1.5"/>`;
+  }).join('');
+  return `<div class="poster-medallion" aria-hidden="true"><svg viewBox="0 0 260 260" fill="none">
+   ${bars}
+   <circle cx="130" cy="130" r="120" stroke="#ef4444" stroke-opacity=".68" stroke-width="2"/>
+   <path d="M130 10 A120 120 0 0 1 234 70" stroke="#fed7aa" stroke-opacity=".9" stroke-width="2.6" stroke-linecap="round"/>
+  </svg></div>`;
+ }
+ if(t.style==='sultan'){
+  const pts=Array.from({length:8},(_,i)=>{
+   const a=(i*45+22.5)*Math.PI/180;
+   return `${(130+122*Math.cos(a)).toFixed(1)},${(130+122*Math.sin(a)).toFixed(1)}`;
+  }).join(' ');
+  const mesh=Array.from({length:11},(_,i)=>{
+   const off=-90+i*18;
+   return `<line x1="${130+off}" y1="20" x2="${130+off+40}" y2="240" stroke="#e4b65c" stroke-opacity=".11" stroke-width=".9"/><line x1="${130+off+40}" y1="20" x2="${130+off}" y2="240" stroke="#e4b65c" stroke-opacity=".11" stroke-width=".9"/>`;
+  }).join('');
+  return `<div class="poster-medallion" aria-hidden="true"><svg viewBox="0 0 260 260" fill="none">
+   <defs><clipPath id="oct-cage"><polygon points="${pts}"/></clipPath></defs>
+   <g clip-path="url(#oct-cage)">${mesh}</g>
+   <polygon points="${pts}" stroke="#e4b65c" stroke-opacity=".62" stroke-width="2" fill="none"/>
+   <circle cx="130" cy="130" r="112" stroke="#f7d98e" stroke-opacity=".72" stroke-width="2"/>
+   <circle cx="130" cy="130" r="98" stroke="#e4b65c" stroke-opacity=".3" stroke-width="1" stroke-dasharray="4 4"/>
+  </svg></div>`;
+ }
+ if(t.style==='znmd'){
+  const ticks=Array.from({length:32},(_,i)=>{
+   const a=i*11.25*Math.PI/180,r1=i%4===0?98:108,r2=120;
+   return `<line x1="${(130+r1*Math.cos(a)).toFixed(1)}" y1="${(130+r1*Math.sin(a)).toFixed(1)}" x2="${(130+r2*Math.cos(a)).toFixed(1)}" y2="${(130+r2*Math.sin(a)).toFixed(1)}" stroke="#f2bf58" stroke-opacity="${i%4===0?'.86':'.42'}" stroke-width="${i%4===0?'1.9':'1'}"/>`;
+  }).join('');
+  return `<div class="poster-medallion" aria-hidden="true"><svg viewBox="0 0 260 260" fill="none">
+   ${ticks}
+   <circle cx="130" cy="130" r="122" stroke="#ffe094" stroke-opacity=".72" stroke-width="1.8"/>
+   <circle cx="130" cy="130" r="98" stroke="#f2bf58" stroke-opacity=".55" stroke-width="1.2"/>
+   <path class="znmd-compass-star" d="M130 16 L138 118 L244 130 L138 142 L130 244 L122 142 L16 130 L122 118 Z" fill="#f2bf58" fill-opacity=".14" stroke="#ffe094" stroke-opacity=".42" stroke-width="1.1"/>
+  </svg></div>`;
+ }
  if(t.style==='mission'){
   return `<div class="poster-medallion" aria-hidden="true"><svg viewBox="0 0 260 260" fill="none">
    <circle cx="130" cy="130" r="120" stroke="#ff731d" stroke-opacity=".38" stroke-width="1.4" stroke-dasharray="18 6 4 6"/>
@@ -921,12 +1877,12 @@ function posterMedallionMarkup(t){
    <circle cx="130" cy="130" r="96" stroke="#e5c173" stroke-opacity=".22" stroke-width="1"/>
   </svg></div>`;
  }
- if(t.style==='ddlj'||t.style==='ddlj-dawn'||t.style==='veer-zaara'||t.style==='marquee'||t.style==='shahenshah'||t.style==='deewar'||t.style==='sholay'){
+ if(['ddlj','ddlj-dawn','veer-zaara','marquee','shahenshah','deewar','sholay','bajirao','jthj','lagaan','swades'].includes(t.style)){
   const c=t.vars['--home-accent-bright']||'#f8cf64';
   return `<div class="poster-medallion" aria-hidden="true"><svg viewBox="0 0 260 260" fill="none">
-   <circle cx="130" cy="130" r="122" stroke="${c}" stroke-opacity=".28" stroke-width="1.2"/>
-   <circle cx="130" cy="130" r="112" stroke="${c}" stroke-opacity=".48" stroke-width="1.8"/>
-   <circle cx="130" cy="130" r="102" stroke="${c}" stroke-opacity=".2" stroke-width="1" stroke-dasharray="4 6"/>
+   <circle cx="130" cy="130" r="122" stroke="${c}" stroke-opacity=".32" stroke-width="1.2"/>
+   <circle cx="130" cy="130" r="112" stroke="${c}" stroke-opacity=".56" stroke-width="1.8"/>
+   <circle cx="130" cy="130" r="102" stroke="${c}" stroke-opacity=".24" stroke-width="1" stroke-dasharray="4 6"/>
   </svg></div>`;
  }
  const c=t.style==='gryffindor'?'#e6b963':'#c8a66a';
@@ -937,8 +1893,37 @@ function posterMedallionMarkup(t){
   <path d="M130 4 L134 14 L126 14 Z M130 256 L134 246 L126 246 Z M4 130 L14 126 L14 134 Z M256 130 L246 126 L246 134 Z" fill="${c}" fill-opacity=".45"/>
  </svg></div>`;
 }
+function posterEmblemMarkup(t){
+ if(t.style==='bajirao'){
+  return `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="12,1.8 19.2,4.8 22.2,12 19.2,19.2 12,22.2 4.8,19.2 1.8,12 4.8,4.8" fill="currentColor" fill-opacity=".16"/><polygon points="12,5 17,7 19,12 17,17 12,19 7,17 5,12 7,7" stroke-width="1.1"/><circle cx="12" cy="12" r="3.6" fill="#fff7e6" fill-opacity=".75" stroke="currentColor" stroke-width="1.2"/></svg>`;
+ }
+ if(t.style==='devdas'){
+  return `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9.8" fill="#1e1028" fill-opacity=".6"/><path d="M12 2.5 L14.5 9.5 L21.5 12 L14.5 14.5 L12 21.5 L9.5 14.5 L2.5 12 L9.5 9.5 Z" fill="#e11d48" fill-opacity=".55"/><path d="M5.3 5.3 L11 10 L18.7 5.3 L14 11 L18.7 18.7 L13 14 L5.3 18.7 L10 13 Z" fill="#2563eb" fill-opacity=".48"/><circle cx="12" cy="12" r="3.2" fill="#f59e0b" fill-opacity=".85" stroke="#fff3cc" stroke-width=".8"/></svg>`;
+ }
+ if(t.style==='king'){
+  return `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 2 V6 M12 18 V22 M2 12 H6 M18 12 H22"/></svg>`;
+ }
+ if(t.style==='koi'){
+  return `<span class="poster-om-glyph" aria-hidden="true">ॐ</span>`;
+ }
+ if(t.style==='krrish'){
+  return `<svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M3 7.5 C6 5.5 9.5 7 12 9.5 C14.5 7 18 5.5 21 7.5 L19.5 15.5 C17 17.5 14 15.5 12 13 C10 15.5 7 17.5 4.5 15.5 Z M7 10.5 L10 11.8 L8.5 13 Z M17 10.5 L14 11.8 L15.5 13 Z"/></svg>`;
+ }
+ if(t.style==='padmaavat'){
+  return `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9.5"/><path d="M12 4 C14 8 14 10 12 12 C10 10 10 8 12 4 Z M12 20 C14 16 14 14 12 12 C10 14 10 16 12 20 Z M4 12 C8 10 10 10 12 12 C10 14 8 14 4 12 Z M20 12 C16 10 14 10 12 12 C14 14 16 14 20 12 Z" fill="currentColor" fill-opacity=".35"/></svg>`;
+ }
+ if(t.style==='znmd'){
+  return `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 3 L14.4 9.6 L21 12 L14.4 14.4 L12 21 L9.6 14.4 L3 12 L9.6 9.6 Z" fill="currentColor" fill-opacity=".32"/></svg>`;
+ }
+ return `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8">
+  <circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="2.5"/>
+  <circle cx="12" cy="6.3" r="1.3"/><circle cx="17" cy="9.2" r="1.3"/>
+  <circle cx="17" cy="14.8" r="1.3"/><circle cx="12" cy="17.7" r="1.3"/>
+  <circle cx="7" cy="14.8" r="1.3"/><circle cx="7" cy="9.2" r="1.3"/>
+ </svg>`;
+}
 function propImg(file,cls){
- return `<img class="prop-sprite ${cls}" src="./themes/props/${file}" alt="" draggable="false">`;
+ return `<img class="prop-sprite ${cls}" src="./themes/props/${file}?v=20270101c" alt="" draggable="false">`;
 }
 function posterCornerArtMarkup(t){
  const c=t.style==='ddlj'?'#f8cf64':t.style==='ddlj-dawn'?'#e8be72':t.style==='gryffindor'?'#e6b963':(t.vars?.['--home-accent-bright']||'#d9b56c');
@@ -968,6 +1953,62 @@ function posterCornerArtMarkup(t){
    ${crown}
   </div>`;
  }
+ if(t.style==='devdas'||t.style==='padmaavat'||t.style==='hahk'||t.style==='bajirao'){
+  const ornate=`<svg class="pca-filigree" viewBox="0 0 56 56" fill="none">
+   <path d="M4 42 V11 Q4 4 11 4 H42" stroke="${c}" stroke-opacity=".62" stroke-width="1.2"/>
+   <path d="M8 29 C8 16 16 8 29 8 C22 15 15 22 8 29 Z" fill="${c}" fill-opacity=".18" stroke="${c}" stroke-opacity=".6" stroke-width=".9"/>
+   <path d="M9 17 Q18 17 18 26 M17 9 Q17 18 26 18" stroke="${c}" stroke-opacity=".5" stroke-width=".85"/>
+   <circle cx="9.5" cy="9.5" r="2.2" fill="${c}" fill-opacity=".78"/>
+  </svg>`;
+  const crown=t.style==='devdas'||t.style==='padmaavat'||t.style==='bajirao'?`<svg class="pca-crown" viewBox="0 0 120 26" fill="none"><path d="M18 2 Q45 4 60 15 Q75 4 102 2" stroke="${c}" stroke-opacity=".72" stroke-width="1.3" fill="none"/><circle cx="60" cy="7" r="3" fill="${c}" fill-opacity=".72"/></svg>`:'';
+  const sparkles=t.style==='hahk'?`<div class="hahk-bokeh-glow" aria-hidden="true"></div>`:'';
+  return `<div class="poster-corner-art" aria-hidden="true">
+   <div class="pca-corner tl">${ornate}</div>
+   <div class="pca-corner tr">${ornate}</div>
+   <div class="pca-corner bl">${ornate}</div>
+   <div class="pca-corner br">${ornate}</div>
+   ${crown}${sparkles}
+  </div>`;
+ }
+ if(t.style==='ramayana'){
+  const temple=`<svg class="pca-filigree" viewBox="0 0 52 52" fill="none">
+   <path d="M4 40 V4 H40" stroke="${c}" stroke-opacity=".75" stroke-width="1.8"/>
+   <path d="M9 30 V9 H30" stroke="${c}" stroke-opacity=".45" stroke-width="1.1"/>
+   <polygon points="10,4 16,10 10,16 4,10" fill="${c}" fill-opacity=".55" stroke="${c}" stroke-width=".9"/>
+  </svg>`;
+  const crown=`<svg class="pca-crown" viewBox="0 0 80 24" fill="none"><polygon points="40,2 49,11 40,20 31,11" fill="${c}" fill-opacity=".35" stroke="${c}" stroke-width="1.4"/></svg>`;
+  return `<div class="poster-corner-art" aria-hidden="true">
+   <div class="pca-corner tl">${temple}</div>
+   <div class="pca-corner tr">${temple}</div>
+   <div class="pca-corner bl">${temple}</div>
+   <div class="pca-corner br">${temple}</div>
+   ${crown}
+  </div>`;
+ }
+ if(t.style==='chennai'){
+  const rail=`<svg class="pca-filigree" viewBox="0 0 48 48" fill="none">
+   <path d="M4 34 V10 C4 6 6 4 10 4 H34" stroke="${c}" stroke-opacity=".74" stroke-width="1.8"/>
+   <circle cx="11" cy="11" r="2.2" fill="${c}" fill-opacity=".75"/>
+   <path d="M4 22 H12 M22 4 V12" stroke="${c}" stroke-opacity=".55" stroke-width="1.2"/>
+  </svg>`;
+  return `<div class="poster-corner-art" aria-hidden="true">
+   <div class="pca-corner tl">${rail}</div>
+   <div class="pca-corner tr">${rail}</div>
+   <div class="pca-corner bl">${rail}</div>
+   <div class="pca-corner br">${rail}</div>
+  </div>`;
+ }
+ if(t.style==='king'||t.style==='wanted'){
+  return `<div class="poster-corner-art is-bullet-hole" aria-hidden="true">
+   <img class="pca-bullethole-img" src="./themes/props/bullet-hole.png?v=20270101" alt="" draggable="false">
+  </div>`;
+ }
+ if(t.style==='jthj'){
+  return `<div class="poster-corner-art is-frost" aria-hidden="true">
+   <div class="pca-frost-tl"></div>
+   <div class="pca-frost-tr"></div>
+  </div>`;
+ }
  if(t.style==='ddlj'||t.style==='ddlj-dawn'||t.style==='hogwarts'||t.style==='gryffindor'){
   const ornate=`<svg class="pca-filigree" viewBox="0 0 48 48" fill="none">
    <path d="M5 36 V11 Q5 5 11 5 H36" stroke="${c}" stroke-opacity=".52" stroke-width="1.15"/>
@@ -982,10 +2023,42 @@ function posterCornerArtMarkup(t){
    <div class="pca-corner br">${ornate}</div>
   </div>`;
  }
- if(t.id==='shahenshah'||t.id==='sholay'||t.id==='amar-akbar-anthony'||t.id==='deewar'||t.id==='veer-zaara'){
+ if(t.style==='baadshah'||t.style==='znmd'||t.style==='rockstar'){
+  const badge=t.style==='baadshah'
+   ?`<polygon points="11,5 15,11 11,17 7,11" fill="${c}" fill-opacity=".72"/>`
+   :(t.style==='rockstar'
+    ?`<rect x="6" y="7" width="3" height="9" rx="1" fill="#ef4444"/><rect x="11" y="5" width="3" height="11" rx="1" fill="${c}"/>`
+    :`<circle cx="11" cy="11" r="3.4" stroke="${c}" stroke-width="1.2" fill="${c}" fill-opacity=".22"/>`);
+  const corner=`<svg class="pca-filigree" viewBox="0 0 48 48" fill="none">
+   <path d="M4 32 V8 Q4 4 8 4 H32" stroke="${c}" stroke-opacity=".68" stroke-width="1.6"/>
+   <path d="M9 22 V9 H22" stroke="${c}" stroke-opacity=".35" stroke-width=".95"/>
+   ${badge}
+  </svg>`;
+  return `<div class="poster-corner-art" aria-hidden="true">
+   <div class="pca-corner tl">${corner}</div>
+   <div class="pca-corner tr">${corner}</div>
+   <div class="pca-corner bl">${corner}</div>
+   <div class="pca-corner br">${corner}</div>
+  </div>`;
+ }
+ if(t.style==='dhoom'||t.style==='krrish'||t.style==='koi'){
+  const col2=t.style==='dhoom'?'#ef233c':(t.style==='krrish'?'#ef4444':'#38bdf8');
+  const hud=`<svg class="pca-filigree" viewBox="0 0 52 52" fill="none">
+   <path d="M3 34 V11 L11 3 H34" stroke="${c}" stroke-opacity=".78" stroke-width="1.7"/>
+   <path d="M8 26 V13 L13 8 H26" stroke="${col2}" stroke-opacity=".72" stroke-width="1.15"/>
+   <circle cx="11" cy="11" r="2" fill="${col2}" fill-opacity=".9"/>
+  </svg>`;
+  return `<div class="poster-corner-art" aria-hidden="true">
+   <div class="pca-corner tl">${hud}</div>
+   <div class="pca-corner tr">${hud}</div>
+   <div class="pca-corner bl">${hud}</div>
+   <div class="pca-corner br">${hud}</div>
+  </div>`;
+ }
+ if(t.id==='shahenshah'||t.id==='sholay'||t.id==='amar-akbar-anthony'||t.id==='deewar'||t.id==='veer-zaara'||t.id==='lagaan'||t.style==='sultan'){
   const stud=`<svg class="pca-stud" viewBox="0 0 20 20" fill="none">
-   <circle cx="10" cy="10" r="4.5" fill="${c}" fill-opacity=".22" stroke="${c}" stroke-opacity=".62" stroke-width="1.1"/>
-   <circle cx="10" cy="10" r="1.6" fill="${c}" fill-opacity=".78"/>
+   <circle cx="10" cy="10" r="4.5" fill="${c}" fill-opacity=".24" stroke="${c}" stroke-opacity=".68" stroke-width="1.1"/>
+   <circle cx="10" cy="10" r="1.6" fill="${c}" fill-opacity=".82"/>
   </svg>`;
   return `<div class="poster-corner-art is-rivets" aria-hidden="true">
    <div class="pca-corner tl">${stud}</div>
@@ -997,8 +2070,6 @@ function posterCornerArtMarkup(t){
  return '';
 }
 function homeThemePropsMarkup(t){
- const c=t.style==='ddlj'?'#f8cf64':t.style==='ddlj-dawn'?'#e8be72':t.style==='gryffindor'?'#e6b963':(t.vars?.['--home-accent-bright']||'#c8a66a');
-
  if(t.style==='raone'){
   const sprites=propImg('raone-c1.png','prop-raone-c1')+propImg('raone-c2.png','prop-raone-c2')+propImg('raone-c3.png','prop-raone-c3')+propImg('raone-cube.png','prop-raone-cube');
   return `<div class="poster-props" aria-hidden="true">${sprites}<svg viewBox="0 0 480 400" fill="none">
@@ -1026,6 +2097,193 @@ function homeThemePropsMarkup(t){
    <path d="M364 26 Q408 -10 450 26" stroke="url(#mi-cord-hi)" stroke-width="4.5" stroke-dasharray="2.5 3.5" stroke-linecap="round"/>
    <circle cx="450" cy="26" r="4.5" fill="#fff2cc"/>
   </svg></div>`;
+ }
+
+ if(t.id==='shahenshah'){
+  const sprites=propImg('shahenshah-badge.png','prop-shahenshah-badge')+
+   propImg('shahenshah-chain.png','prop-shahenshah-chain');
+  const motion=`<div class="cinema-fx"><span class="fx-bokeh fx-amber b1"></span><span class="fx-bokeh fx-gold b4"></span></div>`;
+  return `<div class="poster-props" aria-hidden="true">${sprites}${motion}</div>`;
+ }
+
+ if(t.id==='deewar'){
+  const sprites=propImg('deewar-786.png','prop-deewar-786')+
+   propImg('deewar-cap.png','prop-deewar-cap');
+  const motion=`<div class="cinema-fx"><span class="fx-mist m1"></span><span class="fx-bokeh fx-amber b2"></span></div>`;
+  return `<div class="poster-props" aria-hidden="true">${sprites}${motion}</div>`;
+ }
+
+ if(t.id==='sholay'){
+  const sprites=propImg('sholay-harmonica.png','prop-sholay-coin')+
+   propImg('sholay-handcuffs.png','prop-sholay-belt');
+  const motion=`<div class="cinema-fx"><span class="fx-bokeh fx-amber b1"></span><span class="fx-bokeh fx-gold b2"></span></div>`;
+  return `<div class="poster-props" aria-hidden="true">${sprites}${motion}</div>`;
+ }
+
+ if(t.id==='amar-akbar-anthony'){
+  const sprites=propImg('aaa-mirror.png','prop-aaa-mirror')+
+   propImg('aaa-hat.png','is-behind prop-aaa-hat');
+  const motion=`<div class="cinema-fx"><span class="fx-bokeh fx-gold b1"></span><span class="fx-bokeh fx-rose b2"></span><span class="fx-bokeh fx-gold b4"></span></div>`;
+  return `<div class="poster-props" aria-hidden="true">${sprites}${motion}</div>`;
+ }
+
+ if(t.id==='mughal-e-azam'){
+  const sprites=propImg('devdas-ghungroo.png','prop-mughal-ghungroo')+
+   propImg('mughal-dagger.png','prop-mughal-dagger');
+  const motion=`<div class="cinema-fx"><span class="fx-bokeh fx-crimson b1"></span><span class="fx-bokeh fx-gold b2"></span><span class="fx-bokeh fx-gold b4"></span></div>`;
+  return `<div class="poster-props" aria-hidden="true">${sprites}${motion}</div>`;
+ }
+
+ if(t.id==='veer-zaara'){
+  const sprites=propImg('veerzaara-scarf.png','prop-veerzaara-scarf')+
+   propImg('veerzaara-letters.png','prop-veerzaara-letters');
+  const motion=`<div class="cinema-fx"><span class="fx-bokeh fx-gold b1"></span><span class="fx-bokeh fx-rose b2"></span><span class="fx-bokeh fx-gold b4"></span></div>`;
+  return `<div class="poster-props" aria-hidden="true">${sprites}${motion}</div>`;
+ }
+
+ if(t.id==='baadshah'){
+  const sprites=propImg('baadshah-glasses.png','prop-baadshah-glasses')+
+   propImg('baadshah-cards.png','is-behind prop-baadshah-cards')+
+   propImg('baadshah-dart.png','prop-baadshah-dart')+
+   propImg('baadshah-chips.png','prop-baadshah-chips');
+  const motion=`<div class="cinema-fx">
+   <span class="fx-bokeh fx-gold b1"></span><span class="fx-bokeh fx-gold b2"></span><span class="fx-bokeh fx-crimson b3"></span>
+  </div>`;
+  return `<div class="poster-props" aria-hidden="true">${sprites}${motion}</div>`;
+ }
+
+ if(t.id==='bajirao-mastani'){
+  const sprites=propImg('bajirao-sword.png','prop-bajirao-sword')+
+   propImg('bajirao-diya.png','prop-bajirao-diya');
+  const motion=`<div class="cinema-fx">
+   <span class="fx-bokeh fx-amber b1"></span><span class="fx-bokeh fx-gold b2"></span><span class="fx-bokeh fx-amber b3"></span><span class="fx-bokeh fx-gold b4"></span><span class="fx-bokeh fx-amber b5"></span>
+  </div>`;
+  return `<div class="poster-props" aria-hidden="true">${sprites}${motion}</div>`;
+ }
+
+ if(t.id==='padmaavat'){
+  const sprites=propImg('padmaavat-sword.png','prop-padmaavat-sword');
+  const motion=`<div class="cinema-fx">
+   <span class="fx-bokeh fx-amber b1"></span><span class="fx-bokeh fx-gold b2"></span><span class="fx-bokeh fx-crimson b3"></span><span class="fx-bokeh fx-gold b4"></span><span class="fx-bokeh fx-amber b5"></span>
+  </div>`;
+  return `<div class="poster-props" aria-hidden="true">${sprites}${motion}</div>`;
+ }
+
+ if(t.id==='devdas'){
+  const sprites=propImg('devdas-ghungroo.png','prop-devdas-ghungroo')+
+   propImg('devdas-diya.png','prop-devdas-diya');
+  const motion=`<div class="cinema-fx">
+   <span class="fx-bokeh fx-crimson b1"></span><span class="fx-bokeh fx-gold b2"></span><span class="fx-bokeh fx-crimson b3"></span><span class="fx-bokeh fx-violet b4"></span><span class="fx-bokeh fx-gold b5"></span>
+  </div>`;
+  return `<div class="poster-props" aria-hidden="true">${sprites}${motion}</div>`;
+ }
+
+ if(t.id==='hahk'){
+  const sprites=propImg('hahk-slingshot.png','prop-hahk-slingshot')+
+   propImg('hahk-tuffy.png','prop-hahk-laddoo');
+  const motion=`<div class="cinema-fx">
+   <span class="fx-bokeh fx-rose b1"></span><span class="fx-bokeh fx-gold b2"></span><span class="fx-bokeh fx-rose b3"></span><span class="fx-bokeh fx-gold b4"></span><span class="fx-bokeh fx-rose b5"></span>
+  </div>`;
+  return `<div class="poster-props" aria-hidden="true">${sprites}${motion}</div>`;
+ }
+
+ if(t.id==='chennai-express'){
+  const sprites=propImg('chennai-lantern.png','prop-chennai-lantern');
+  const motion=`<div class="cinema-fx">
+   <span class="fx-mist m1"></span><span class="fx-mist m2"></span>
+   <span class="fx-bokeh fx-gold b1"></span><span class="fx-bokeh fx-gold b3"></span>
+  </div>`;
+  return `<div class="poster-props" aria-hidden="true">${sprites}${motion}</div>`;
+ }
+
+ if(t.id==='dhoom'){
+  const sprites=propImg('dhoom-helmet.png','prop-dhoom-helmet');
+  const motion=`<div class="cinema-fx">
+   <span class="speed-beam sb1"></span><span class="speed-beam sb2"></span><span class="speed-beam sb3"></span>
+  </div>`;
+  return `<div class="poster-props" aria-hidden="true">${sprites}${motion}</div>`;
+ }
+
+ if(t.id==='jab-tak-hai-jaan'){
+  const sprites=propImg('jthj-diary.png','prop-jthj-diary')+
+   propImg('jthj-timer.png','prop-jthj-timer');
+  const motion=`<div class="cinema-fx">
+   <span class="fx-snow sm1"></span><span class="fx-snow sm2"></span><span class="fx-snow sm3"></span><span class="fx-snow sm4"></span><span class="fx-snow sm5"></span><span class="fx-snow sm6"></span>
+  </div>`;
+  return `<div class="poster-props" aria-hidden="true">${sprites}${motion}</div>`;
+ }
+
+ if(t.id==='krrish'){
+  const sprites=propImg('krrish-mask.png','prop-krrish-mask')+
+   propImg('krrish-core.png','prop-krrish-core prop-glow-blue');
+  const motion=`<div class="cinema-fx">
+   <span class="rim-flare rim-crimson"></span>
+   <span class="fx-bokeh fx-crimson b1"></span><span class="fx-bokeh fx-cyan b3"></span>
+  </div>`;
+  return `<div class="poster-props" aria-hidden="true">${sprites}${motion}</div>`;
+ }
+
+ if(t.id==='ramayana-part1'){
+  const sprites=propImg('ramayana-bow.png','prop-ramayana-bow')+
+   propImg('ramayana-crown.png','prop-ramayana-crown');
+  const motion=`<div class="cinema-fx">
+   <span class="astra-beam"></span>
+   <span class="fx-bokeh fx-gold b1"></span><span class="fx-bokeh fx-amber b2"></span><span class="fx-bokeh fx-gold b4"></span>
+  </div>`;
+  return `<div class="poster-props" aria-hidden="true">${sprites}${motion}</div>`;
+ }
+
+ if(t.id==='rockstar'||t.id==='sultan'||t.id==='znmd'){
+  const sprites=t.id==='rockstar'
+   ?propImg('rockstar-guitar.png','prop-rockstar-guitar')
+   :(t.id==='znmd'
+    ?(propImg('znmd-camera.png','prop-znmd-camera')+propImg('znmd-goggles.png','prop-znmd-goggles')+propImg('znmd-tomato.png','prop-znmd-tomato')+propImg('znmd-sangria.png','prop-znmd-sangria'))
+    :(propImg('sultan-belt.png','prop-sultan-belt')+propImg('sultan-gada.png','prop-sultan-gada')));
+  const tone=t.id==='rockstar'?'fx-crimson':(t.id==='znmd'?'fx-gold':'fx-amber');
+  const flare=t.id==='rockstar'?`<span class="rim-flare rim-amber"></span>`:'';
+  const motion=`<div class="cinema-fx">
+   ${flare}
+   <span class="fx-bokeh ${tone} b1"></span><span class="fx-bokeh fx-gold b2"></span><span class="fx-bokeh ${tone} b3"></span><span class="fx-bokeh fx-gold b4"></span>
+  </div>`;
+  return `<div class="poster-props" aria-hidden="true">${sprites}${motion}</div>`;
+ }
+
+ if(t.id==='king'){
+  const sprites=propImg('king-bullet.png','prop-king-bullet')+
+   propImg('king-rose.png','prop-king-rose')+
+   propImg('king-card.png','prop-king-card');
+  const motion=`<div class="cinema-fx">
+   <span class="rim-flare rim-crimson"></span>
+   <span class="fx-bokeh fx-crimson b1"></span><span class="fx-bokeh fx-gold b2"></span><span class="fx-bokeh fx-crimson b3"></span><span class="fx-bokeh fx-gold b4"></span>
+  </div>`;
+  return `<div class="poster-props" aria-hidden="true">${sprites}${motion}</div>`;
+ }
+
+ if(t.id==='koi-mil-gaya'){
+  const sprites=propImg('koi-ufo.png','prop-koi-ufo')+
+   propImg('koi-orb.png','prop-koi-orb prop-glow-blue');
+  const glints=`<div class="cinema-fx"><span class="fx-bokeh fx-cyan b1"></span><span class="fx-bokeh fx-cyan b2"></span><span class="fx-bokeh fx-cyan b3"></span></div>`;
+  return `<div class="poster-props" aria-hidden="true"><div class="koi-tractor-beam"></div>${sprites}${glints}</div>`;
+ }
+
+ if(t.id==='lagaan'){
+  const sprites=propImg('lagaan-bat-ball.png','prop-lagaan-bat')+
+   propImg('lagaan-scroll.png','prop-lagaan-scroll');
+  const dust=`<div class="cinema-fx"><span class="fx-bokeh fx-gold b1"></span><span class="fx-bokeh fx-amber b3"></span></div>`;
+  return `<div class="poster-props" aria-hidden="true">${sprites}${dust}</div>`;
+ }
+
+ if(t.id==='swades'){
+  const sprites=propImg('swades-shelf.png','is-shelf-b prop-swades-shelf')+propImg('swades-left.png','prop-swades-left')+propImg('swades-nasa.png','prop-swades-nasa')+propImg('swades-right.png','prop-swades-bulb');
+  return `<div class="poster-props" aria-hidden="true">${sprites}</div>`;
+ }
+
+ if(t.id==='wanted'){
+  const sprites=propImg('wanted-glasses.png','prop-wanted-glasses')+
+   propImg('wanted-bullet.png','prop-wanted-bullet')+
+   propImg('wanted-badge.png','prop-wanted-badge');
+  const laserSvg=`<svg class="motion-layer" viewBox="0 0 480 400" fill="none"><defs><linearGradient id="wanted-laser" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#ffedd5" stop-opacity=".95"/><stop offset="55%" stop-color="#ef4444" stop-opacity=".85"/><stop offset="100%" stop-color="#ef4444" stop-opacity="0"/></linearGradient></defs><line x1="398" y1="100" x2="466" y2="26" stroke="url(#wanted-laser)" stroke-width="2.2" stroke-linecap="round"/><circle cx="398" cy="100" r="3" fill="#ffedd5"/></svg>`;
+  return `<div class="poster-props" aria-hidden="true">${sprites}${laserSvg}</div>`;
  }
 
  const isDdlj=t.style==='ddlj'||t.style==='ddlj-dawn';
@@ -1679,7 +2937,7 @@ function R(){
  let h='';
  if(view=='home'){
   const activeTheme=HOME_THEMES[homeThemeIdx%HOME_THEMES.length];
-  const sample=GAME_DATABASE.find(c=>c.type==='Movie'&&c.title.toLowerCase()===activeTheme.title.toLowerCase())||{
+  const sample=GAME_DATABASE.find(c=>c.type==='Movie'&&c.title.toLowerCase()===activeTheme.title.toLowerCase()&&(!activeTheme.year||Number(c.year)===activeTheme.year)&&(!activeTheme.language||c.language===activeTheme.language))||{
    type:'Movie',
    title:activeTheme.title,
    year:activeTheme.year,
@@ -1691,9 +2949,11 @@ function R(){
   };
   const movieTotal=GAME_DATABASE.filter(c=>c.type==='Movie').length;
   const songDialogueTotal=totalCards-movieTotal;
-  const reelNum=sample.year||activeTheme.year||String((homeThemeIdx%HOME_THEMES.length)+1).padStart(3,'0');
+  const reelNum=activeTheme.year||sample.year||String((homeThemeIdx%HOME_THEMES.length)+1).padStart(3,'0');
   const displayGenres=activeTheme.genres||sample.genre||[];
   const displayDiff=activeTheme.difficulty||sample.difficulty||'Lite';
+  const displayLang=activeTheme.language||sample.language||'Hindi';
+  const displayDirector=activeTheme.director||(sample.directors&&sample.directors[0])||'';
   h=`<section class="hero-shell">
    <div class="hero-grid">
     <div class="hero-copy-col">
@@ -1725,22 +2985,15 @@ function R(){
         <span>REEL #${esc(reelNum)}</span>
        </div>
        <div class="poster-content">
-        <div class="reel-mark" aria-hidden="true">
-         <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8">
-          <circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="2.5"/>
-          <circle cx="12" cy="6.3" r="1.3"/><circle cx="17" cy="9.2" r="1.3"/>
-          <circle cx="17" cy="14.8" r="1.3"/><circle cx="12" cy="17.7" r="1.3"/>
-          <circle cx="7" cy="14.8" r="1.3"/><circle cx="7" cy="9.2" r="1.3"/>
-         </svg>
-        </div>
-        <p class="poster-eyebrow">${esc(sample.type+' · '+(sample.decade||activeTheme.decade))}</p>
-        <div class="poster-heading">${esc(sample.title)}</div>
+        <div class="reel-mark" aria-hidden="true">${posterEmblemMarkup(activeTheme)}</div>
+        <p class="poster-eyebrow">${esc(sample.type+' · '+(activeTheme.decade||sample.decade))}</p>
+        <div class="poster-heading">${esc(activeTheme.title)}</div>
         <div class="poster-meta-pills">
-         ${[sample.language||activeTheme.language,displayDiff,...displayGenres.slice(0,2)].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join('')}
+         ${[displayLang,displayDiff,...displayGenres.slice(0,2)].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join('')}
         </div>
        </div>
        <div class="poster-bottom">
-        <span>${sample.directors?.length?'DIR. '+esc(sample.directors[0].toUpperCase()):'DIR. '+esc(activeTheme.director.toUpperCase())}</span>
+        <span>DIR. ${esc(displayDirector.toUpperCase())}</span>
         <button type="button" class="poster-cycle-btn" data-a="cyclePreview">Next Card ↻</button>
        </div>
       </div>
