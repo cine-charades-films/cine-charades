@@ -399,12 +399,41 @@ body[data-season="winter-newyear"] .ticket .mini {
 }
 
 @media (max-width: 1180px) {
-  .prop-tree, .prop-snowman {
-    display: none;
+  .prop-tree {
+    width: 140px;
+    left: -14px;
+    bottom: -4px;
+    opacity: 0.82;
+  }
+  .prop-snowman {
+    width: 105px;
+    right: 4px;
+    bottom: 0;
+    opacity: 0.85;
   }
 }
 @media (max-width: 820px) {
-  .prop-bells, .prop-ornaments-header {
-    opacity: 0.35;
+  .prop-tree {
+    width: 112px;
+    left: -12px;
+    opacity: 0.75;
+  }
+  .prop-snowman {
+    width: 86px;
+    right: 2px;
+    opacity: 0.78;
+  }
+  .prop-bells {
+    width: 62px;
+    top: 46px;
+    left: 6px;
+    opacity: 0.75;
+  }
+  .prop-ornaments-header {
+    width: 120px;
+    opacity: 0.75;
+  }
+  .prop-sleigh {
+    width: 185px;
   }
 }
