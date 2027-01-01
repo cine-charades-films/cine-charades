@@ -1,0 +1,410 @@
+/* ===== Cine Charades — Winter + New Year 2027 Inner-Page Seasonal Theme ===== */
+/* Strictly scoped to body[data-season="winter-newyear"] so the outer homepage is 100% untouched. */
+
+#winter-season-root {
+  display: none;
+}
+body[data-season="winter-newyear"] #winter-season-root {
+  display: block;
+}
+
+body[data-season="winter-newyear"] {
+  background:
+    radial-gradient(ellipse 90% 45% at 50% -4%, rgba(255, 200, 105, 0.14) 0%, transparent 62%),
+    radial-gradient(ellipse 60% 48% at 12% 14%, rgba(255, 195, 110, 0.12) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 48% at 88% 14%, rgba(255, 195, 110, 0.12) 0%, transparent 60%),
+    radial-gradient(ellipse 75% 55% at 50% 45%, rgba(65, 115, 175, 0.14) 0%, transparent 72%),
+    radial-gradient(circle at 50% 0%, #162438 0%, #0b121e 52%, #05080e 100%) !important;
+  color: #f4f8ff;
+}
+
+body[data-season="winter-newyear"] #bg .home-scene,
+body[data-season="winter-newyear"] #bg .bg-orb {
+  opacity: 0 !important;
+}
+
+/* Continuous Canvases (Background Snow+Fireworks & Foreground Snow) */
+#winter-fx-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+#winter-fg-snow-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 24;
+}
+
+/* Continuous Viewport Freezing Mist */
+.frost-viewport-frame {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+  background:
+    radial-gradient(ellipse at 0% 0%, rgba(195, 235, 255, 0.14) 0%, transparent 28%),
+    radial-gradient(ellipse at 100% 0%, rgba(195, 235, 255, 0.14) 0%, transparent 28%),
+    radial-gradient(ellipse at 0% 100%, rgba(175, 225, 255, 0.11) 0%, transparent 26%),
+    radial-gradient(ellipse at 100% 100%, rgba(175, 225, 255, 0.11) 0%, transparent 26%);
+  box-shadow: inset 0 0 90px rgba(145, 212, 255, 0.12);
+  animation: frostBreath 6.5s ease-in-out infinite;
+}
+@keyframes frostBreath {
+  0%, 100% { opacity: 0.78; }
+  50% { opacity: 1; }
+}
+
+/* ===== Real Transparent PNG Props ===== */
+.prop-pine-garland {
+  position: fixed;
+  top: -68px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(1280px, 106vw);
+  height: 165px;
+  object-fit: cover;
+  object-position: center;
+  pointer-events: none;
+  z-index: 11;
+  opacity: 0.88;
+  filter: brightness(0.76) contrast(1.08) saturate(0.95) drop-shadow(0 12px 24px rgba(0, 0, 0, 0.75));
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 55%, rgba(0, 0, 0, 0) 100%);
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 55%, rgba(0, 0, 0, 0) 100%);
+}
+
+/* 3-Leg Santa Sleigh Loop (Over Layouts, Click-Through) */
+.prop-sleigh {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 265px;
+  height: auto;
+  pointer-events: none;
+  z-index: 25;
+  filter: brightness(0.86) contrast(1.08) drop-shadow(0 10px 22px rgba(0, 0, 0, 0.65)) drop-shadow(0 0 18px rgba(255, 215, 130, 0.25));
+  animation: sleighThreeLeg 36s linear infinite;
+}
+@keyframes sleighThreeLeg {
+  0%    { transform: translate(-340px, 11vh) scaleX(1) rotate(-2deg); opacity: 0; }
+  3%    { opacity: 0.94; }
+  29%   { opacity: 0.94; }
+  32%   { transform: translate(calc(100vw + 80px), 15vh) scaleX(1) rotate(2deg); opacity: 0; }
+
+  33%   { transform: translate(calc(100vw + 80px), 44vh) scaleX(-1) rotate(-6deg); opacity: 0; }
+  36%   { opacity: 0.94; }
+  62%   { opacity: 0.94; }
+  65%   { transform: translate(-340px, 78vh) scaleX(-1) rotate(-4deg); opacity: 0; }
+
+  66%   { transform: translate(calc(100vw + 80px), 80vh) scaleX(-1) rotate(7deg); opacity: 0; }
+  69%   { opacity: 0.94; }
+  95%   { opacity: 0.94; }
+  99%   { transform: translate(-340px, 20vh) scaleX(-1) rotate(5deg); opacity: 0; }
+  100%  { transform: translate(-340px, 11vh) scaleX(1) rotate(-2deg); opacity: 0; }
+}
+
+.prop-bells {
+  position: fixed;
+  top: 52px;
+  left: 14px;
+  width: 90px;
+  height: auto;
+  pointer-events: none;
+  z-index: 16;
+  transform-origin: top center;
+  filter: brightness(0.88) contrast(1.08) drop-shadow(0 12px 18px rgba(0, 0, 0, 0.72));
+  animation: bellSway 4.8s ease-in-out infinite;
+}
+@keyframes bellSway {
+  0%, 100% { transform: rotate(-3deg); }
+  50% { transform: rotate(3deg); }
+}
+
+.prop-tree {
+  position: fixed;
+  bottom: -8px;
+  left: -18px;
+  width: 255px;
+  height: auto;
+  pointer-events: none;
+  z-index: 3;
+  filter: brightness(0.82) contrast(1.06) drop-shadow(0 14px 28px rgba(0, 0, 0, 0.85)) drop-shadow(0 0 28px rgba(255, 200, 100, 0.16));
+  animation: treeGlowBreath 4.5s ease-in-out infinite;
+}
+@keyframes treeGlowBreath {
+  0%, 100% { filter: brightness(0.8) contrast(1.06) drop-shadow(0 14px 28px rgba(0, 0, 0, 0.85)) drop-shadow(0 0 22px rgba(255, 200, 100, 0.14)); }
+  50% { filter: brightness(0.88) contrast(1.08) drop-shadow(0 14px 28px rgba(0, 0, 0, 0.85)) drop-shadow(0 0 34px rgba(255, 210, 120, 0.28)); }
+}
+
+.prop-snowman {
+  position: fixed;
+  bottom: 2px;
+  right: 12px;
+  width: 165px;
+  height: auto;
+  pointer-events: none;
+  z-index: 3;
+  filter: brightness(0.86) contrast(1.05) drop-shadow(0 14px 26px rgba(0, 0, 0, 0.8));
+  animation: snowmanBob 5.2s ease-in-out infinite;
+}
+@keyframes snowmanBob {
+  0%, 100% { transform: translateY(0) rotate(-1deg); }
+  50% { transform: translateY(-4px) rotate(1deg); }
+}
+
+/* Larger Colorful Draped Glass Bulb Garlands */
+.garland-corner {
+  position: fixed;
+  top: 0;
+  width: 470px;
+  height: 205px;
+  pointer-events: none;
+  z-index: 12;
+  overflow: visible;
+}
+.garland-left { left: -10px; }
+.garland-right { right: -10px; transform: scaleX(-1); }
+.bulb-unit {
+  transform-box: fill-box;
+  transform-origin: top center;
+  animation: bulbLiveGlow var(--dur, 2.8s) ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+}
+@keyframes bulbLiveGlow {
+  0%, 100% { opacity: 0.72; filter: brightness(0.9); }
+  50% { opacity: 1; filter: brightness(1.25); }
+}
+
+/* ===== Topbar Winter + New Year 2027 Decoration ===== */
+body[data-season="winter-newyear"] .topbar {
+  position: relative;
+  z-index: 20;
+  background: linear-gradient(180deg, rgba(30, 42, 62, 0.94) 0%, rgba(16, 24, 38, 0.96) 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  box-shadow:
+    0 18px 36px rgba(0, 0, 0, 0.62),
+    0 4px 10px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.18) !important;
+}
+.prop-bow-left, .prop-bow-right {
+  position: absolute;
+  top: -12px;
+  width: 54px;
+  height: auto;
+  pointer-events: none;
+  z-index: 25;
+  filter: brightness(0.92) contrast(1.06) drop-shadow(0 8px 14px rgba(0, 0, 0, 0.72));
+}
+.prop-bow-left { left: -6px; top: -8px; transform: rotate(-14deg); }
+.prop-bow-right { right: -6px; top: -8px; transform: rotate(14deg); }
+
+.prop-ornaments-header {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 175px;
+  height: auto;
+  pointer-events: none;
+  z-index: 24;
+  filter: brightness(0.9) contrast(1.08) drop-shadow(0 10px 16px rgba(0, 0, 0, 0.75));
+  animation: bellSway 6.5s ease-in-out infinite;
+}
+
+.prop-2027-header {
+  height: 36px;
+  width: auto;
+  pointer-events: none;
+  margin-left: 8px;
+  filter: brightness(0.96) contrast(1.06) drop-shadow(0 4px 12px rgba(0, 0, 0, 0.7)) drop-shadow(0 0 14px rgba(255, 210, 120, 0.35));
+}
+
+/* ===== Inner-Page Matte Slate Cards + Organic Hoarfrost ===== */
+body[data-season="winter-newyear"] .screen {
+  position: relative;
+  z-index: 5;
+}
+
+body[data-season="winter-newyear"] .card-panel,
+body[data-season="winter-newyear"] .lobby-start,
+body[data-season="winter-newyear"] .scorecard-panel,
+body[data-season="winter-newyear"] .form-panel {
+  position: relative;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(190, 228, 255, 0.08) 0%, transparent 52%),
+    linear-gradient(172deg, #1f2e45 0%, #142033 55%, #0d1523 100%) !important;
+  border: 1px solid rgba(185, 226, 255, 0.22) !important;
+  box-shadow:
+    0 32px 64px -14px rgba(1, 3, 9, 0.92),
+    0 10px 24px -6px rgba(1, 3, 9, 0.75),
+    0 0 30px rgba(130, 198, 255, 0.08),
+    inset 0 1px 0 rgba(235, 248, 255, 0.24),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.55) !important;
+}
+
+body[data-season="winter-newyear"] .lobby-start {
+  background:
+    radial-gradient(ellipse at 50% 15%, rgba(246, 213, 142, 0.14) 0%, transparent 55%),
+    linear-gradient(175deg, #23334c 0%, #152134 55%, #0e1624 100%) !important;
+  border-color: rgba(246, 213, 142, 0.42) !important;
+}
+
+.frost-img {
+  position: absolute;
+  width: 135px;
+  height: 135px;
+  pointer-events: none;
+  z-index: 4;
+  border-radius: inherit;
+  animation: frostShimmer 5.5s ease-in-out infinite;
+}
+.frost-tl { top: 0; left: 0; }
+.frost-tr { top: 0; right: 0; transform: scaleX(-1); }
+.frost-bl { bottom: 0; left: 0; transform: scaleY(-1); }
+.frost-br { bottom: 0; right: 0; transform: scale(-1, -1); }
+@keyframes frostShimmer {
+  0%, 100% { opacity: 0.76; filter: drop-shadow(0 0 4px rgba(185, 232, 255, 0.25)); }
+  50% { opacity: 1; filter: drop-shadow(0 0 12px rgba(215, 244, 255, 0.55)); }
+}
+
+/* Filter Chips & Buttons */
+body[data-season="winter-newyear"] .chip {
+  background: linear-gradient(180deg, rgba(38, 53, 78, 0.88) 0%, rgba(21, 31, 48, 0.94) 100%);
+  border-color: rgba(255, 255, 255, 0.14);
+  color: #d6e4f6;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+body[data-season="winter-newyear"] .chip.on {
+  background: linear-gradient(180deg, #d4efff 0%, #84c0ec 100%) !important;
+  border-color: #eef8ff !important;
+  color: #0b1628 !important;
+  box-shadow: 0 4px 16px rgba(142, 207, 255, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.9) !important;
+}
+body[data-season="winter-newyear"] .btn-primary {
+  background: linear-gradient(180deg, #fce4a8 0%, #cc912c 100%) !important;
+  color: #16120a !important;
+  box-shadow: 0 10px 28px rgba(212, 155, 53, 0.46), 0 4px 10px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.78) !important;
+}
+body[data-season="winter-newyear"] .btn.ok {
+  background: linear-gradient(180deg, #fce4a8 0%, #cc912c 100%) !important;
+  color: #16120a !important;
+  box-shadow: 0 12px 30px rgba(234, 185, 91, 0.46), 0 4px 10px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.78) !important;
+}
+body[data-season="winter-newyear"] .btn.no {
+  background: linear-gradient(180deg, rgba(46, 61, 86, 0.94), rgba(24, 34, 51, 0.98)) !important;
+  color: #e2ecf8 !important;
+  border: 1px solid rgba(255, 255, 255, 0.18) !important;
+}
+
+/* Santa Hat Perched on Corner */
+.prop-hat {
+  position: absolute;
+  top: -42px;
+  right: -24px;
+  width: 90px;
+  height: auto;
+  pointer-events: none;
+  z-index: 12;
+  transform: rotate(10deg);
+  filter: brightness(0.9) contrast(1.06) drop-shadow(0 12px 16px rgba(0, 0, 0, 0.72));
+}
+
+/* ===== Completely Frozen & Ice-Cracked Live Gameplay Ticket Card ===== */
+body[data-season="winter-newyear"] .ticket {
+  position: relative;
+  overflow: visible !important;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(220, 245, 255, 0.34) 0%, transparent 62%),
+    radial-gradient(ellipse at 50% 100%, rgba(190, 232, 255, 0.24) 0%, transparent 60%),
+    linear-gradient(170deg, #2b4566 0%, #1a304c 52%, #112238 100%) !important;
+  color: #ffffff !important;
+  border: 2px solid rgba(215, 244, 255, 0.78) !important;
+  box-shadow:
+    0 34px 68px -12px rgba(1, 3, 9, 0.92),
+    0 0 52px rgba(155, 222, 255, 0.34),
+    inset 0 0 48px rgba(195, 236, 255, 0.32),
+    inset 0 2px 0 rgba(255, 255, 255, 0.65) !important;
+}
+
+.ticket-fx-clip {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 3;
+}
+.ticket-ice-sheet {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+  z-index: 3;
+  opacity: 0.96;
+  mix-blend-mode: screen;
+  animation: frostShimmer 5.5s ease-in-out infinite;
+}
+.ticket-snow-ledge {
+  position: absolute;
+  top: -4px;
+  left: 0;
+  right: 0;
+  height: 36px;
+  pointer-events: none;
+  z-index: 6;
+  background:
+    radial-gradient(ellipse 22% 70% at 15% 15%, rgba(255, 255, 255, 0.96) 0%, transparent 100%),
+    radial-gradient(ellipse 28% 75% at 45% 10%, rgba(242, 250, 255, 0.94) 0%, transparent 100%),
+    radial-gradient(ellipse 24% 68% at 76% 14%, rgba(255, 255, 255, 0.95) 0%, transparent 100%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.9) 0%, rgba(210, 238, 255, 0.55) 45%, rgba(170, 218, 250, 0) 100%);
+  filter: drop-shadow(0 5px 10px rgba(15, 40, 75, 0.45));
+}
+
+body[data-season="winter-newyear"] .ticket .frost-img {
+  width: 210px;
+  height: 210px;
+  opacity: 0.98;
+}
+body[data-season="winter-newyear"] .ticket .badge {
+  position: relative;
+  z-index: 8;
+  background: rgba(11, 24, 42, 0.72) !important;
+  border: 1px solid rgba(210, 240, 255, 0.5) !important;
+  color: #eef8ff !important;
+}
+body[data-season="winter-newyear"] .ticket .t {
+  position: relative;
+  z-index: 8;
+  color: #ffffff !important;
+  text-shadow:
+    0 1px 0 #e6f6ff,
+    0 2px 0 #94cef2,
+    0 4px 0 #26486e,
+    0 8px 18px rgba(3, 10, 22, 0.95),
+    0 0 28px rgba(205, 242, 255, 0.72) !important;
+}
+body[data-season="winter-newyear"] .ticket a[data-a="hint"],
+body[data-season="winter-newyear"] .ticket .mini {
+  position: relative;
+  z-index: 8;
+  color: #eef8ff !important;
+  text-shadow: 0 2px 10px rgba(5, 14, 28, 0.95);
+}
+
+@media (max-width: 1180px) {
+  .prop-tree, .prop-snowman {
+    display: none;
+  }
+}
+@media (max-width: 820px) {
+  .prop-bells, .prop-ornaments-header {
+    opacity: 0.35;
+  }
+}

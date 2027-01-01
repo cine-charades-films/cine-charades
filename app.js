@@ -3030,6 +3030,7 @@ function R(){
  a.className=k!=lk?'pg':'';lk=k;
  a.innerHTML=top+`<main class="screen screen-${view}">${h}</main><footer class="site-footer"><span>CINE CHARADES <i>·</i> THE SHOW MUST GO ON</span><span>${totalCards.toLocaleString()} TITLES IN LIBRARY</span></footer>`+rulesModalMarkup();
  applyHomeTheme(view==='home'?HOME_THEMES[homeThemeIdx%HOME_THEMES.length]:null);
+ if(window.syncWinterInnerTheme)window.syncWinterInnerTheme(view!=='home');
  theme(view=='game'&&S.phase=='play'&&(mode=='local'||me==P)?S.card:null);
 }
 
